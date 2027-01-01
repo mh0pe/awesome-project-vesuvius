@@ -56,7 +56,7 @@ flowchart LR
 
 ## Catalog Overview
 
-The catalog currently tracks **243 verified public resources** (**59 official 📜**) across **12/12 categories** (metrics snapshot: `2027-01-01`). Every URL in [`catalog/resources.json`](catalog/resources.json) is rendered in canonical sorted order below and verified automatically in CI.
+The catalog currently tracks **249 verified public resources** (**59 official 📜**) across **12/12 categories** (metrics snapshot: `2027-01-01`). Every URL in [`catalog/resources.json`](catalog/resources.json) is rendered in canonical sorted order below and verified automatically in CI.
 
 ## Contents
 
@@ -64,12 +64,12 @@ The catalog currently tracks **243 verified public resources** (**59 official �
 - [Catalog Overview](#catalog-overview)
   - [Official Portals, Open Data & Specifications](#official-portals-open-data--specifications) (11)
   - [Data Access, Streaming, Compression & Open-Data Audits](#data-access-streaming-compression--open-data-audits) (17)
-  - [Interactive Viewers, Cartography GUIs & 3D Visualization](#interactive-viewers-cartography-guis--3d-visualization) (20)
-  - [3D Segmentation, Surface Tracing & Winding Estimation](#3d-segmentation-surface-tracing--winding-estimation) (43)
+  - [Interactive Viewers, Cartography GUIs & 3D Visualization](#interactive-viewers-cartography-guis--3d-visualization) (21)
+  - [3D Segmentation, Surface Tracing & Winding Estimation](#3d-segmentation-surface-tracing--winding-estimation) (46)
   - [Mesh Repair, Layer-Switch Cutting, Joining & Flattening](#mesh-repair-layer-switch-cutting-joining--flattening) (15)
   - [Cross-Scan Registration & Volume Alignment](#cross-scan-registration--volume-alignment) (7)
-  - [Ink Detection Models & Accelerated Inference](#ink-detection-models--accelerated-inference) (34)
-  - [Hugging Face Models, Checkpoints & Surface Datasets](#hugging-face-models-checkpoints--surface-datasets) (38)
+  - [Ink Detection Models & Accelerated Inference](#ink-detection-models--accelerated-inference) (35)
+  - [Hugging Face Models, Checkpoints & Surface Datasets](#hugging-face-models-checkpoints--surface-datasets) (39)
   - [Letter Recognition, Papyrology, Evidence Fusion & Controls](#letter-recognition-papyrology-evidence-fusion--controls) (4)
   - [Formal Verification, Numerical Reproducibility & Audit Suites](#formal-verification-numerical-reproducibility--audit-suites) (9)
   - [Research Papers, Preprints & Technical Reports](#research-papers-preprints--technical-reports) (28)
@@ -128,6 +128,7 @@ Desktop and browser viewers, manual annotation GUIs, slab browsers, and pipeline
 
 | Resource | Last Release | Last Merge | Avg PR Stale (7 / 30 / 90 / 365d) | ★ Stars | Summary |
 | --- | :---: | :---: | :---: | ---: | --- |
+| **[TOMOS: Slices of Eight Closed Scrolls](https://andreashad04.github.io/tomos/)** *(Andreas Hadjinicolaou · CC-BY-NC-4.0)* | `2026-12-30` | — | — | 0 | Browser viewer for eight closed scrolls rebuilt from the public X-ray pictures, one full slice every half millimetre. |
 | 📜 **[VC3D (Volume Cartographer in Villa)](https://github.com/ScrollPrize/villa/tree/main/volume-cartographer)** *(Vesuvius Challenge · MIT)* | `2026-12-29` | `2026-12-31` | 4.4d / 11.6d / 11.7d / 9.8d | 408 | Interactive 3D application for viewing, segmenting, editing, and virtually unwrapping Herculaneum scroll volumes. |
 | **[vesuvius-gui](https://github.com/jrudolph/vesuvius-gui)** *(Johannes Rudolph · Unspecified)* | `2025-09-08` | `2025-09-08` | — | 9 | Single-binary desktop GUI for rendering scroll volumes and segments on the fly. |
 | **[vesuvius-render](https://github.com/jrudolph/vesuvius-gui?tab=readme-ov-file#vesuvius-render)** *(Johannes Rudolph · Unspecified)* | `2025-09-08` | `2025-09-08` | — | 9 | Self-contained CPU segment renderer streaming CT data on the fly from OBJ meshes. |
@@ -155,6 +156,8 @@ Virtual unrolling toolkits, automatic sheet tracers, winding-number solvers, GPU
 
 | Resource | Last Release | Last Merge | Avg PR Stale (7 / 30 / 90 / 365d) | ★ Stars | Summary |
 | --- | :---: | :---: | :---: | ---: | --- |
+| **[MITOS: Papyrus Fibres of Six Scrolls](https://github.com/AndreasHad04/mitos)** *(Andreas Hadjinicolaou · MIT AND CC-BY-NC-4.0)* | `2026-12-31` | — | — | 0 | 244,123 papyrus fibres of six closed scrolls as lines in the CT volumes (3,120 m), the net that finds them, and a command that says which turn a segment lies on. |
+| **[PHYLLO: Seven Flat Blocks, Sheet by Sheet](https://github.com/AndreasHad04/herculaneum-stacks)** *(Andreas Hadjinicolaou · CC-BY-NC-4.0)* | `2026-12-30` | — | — | 0 | Seven flat blocks of Herculaneum papyrus with 560 layers numbered and laid flat as tifxyz meshes, with transforms to the 2.4 and 1.7 µm scans for six of them. |
 | **[winding-sync](https://github.com/abundantjoe/winding-sync)** *(Joseph Balmaceda · Unspecified)* | `2026-07-30` | — | 7.0d / 30.0d / 90.0d / 156.8d | 0 | Structure-tensor relative winding constraint generator reconciled globally via exact L1 integer synchronization LP. |
 | 📜 **[Volume Cartographer (EduceLab)](https://github.com/educelab/volume-cartographer)** *(EduceLab · GPL-3.0)* | `2026-03-23` | `2026-12-22` | 7.0d / 1.6d / 4.3d / 13.1d | 74 | Original virtual unwrapping toolkit and graphical annotation interface created by EduceLab. |
 | **[scrollreading](https://github.com/WillStevens/scrollreading)** *(Will Stevens · Unspecified)* | `2026-01-01` | — | 7.0d / 30.0d / 89.7d / 149.6d | 3 | Flood-fill experiments for extracting non-intersecting papyrus surfaces from CT volumes. |
@@ -189,6 +192,7 @@ Virtual unrolling toolkits, automatic sheet tracers, winding-number solvers, GPU
 | **[spiral-fit-consumer-gpu](https://github.com/7jycwjmbfn-eng/spiral-fit-consumer-gpu)** *(Shuhan Yang · Unspecified)* | — | — | — | 0 | Drop-in bitwise-identical sparse cache and linking replacements running the villa spiral fitter on 12 GB consumer GPUs. |
 | **[spiral-winding-audit](https://github.com/TAUIL-Abd-Elilah/spiral-winding-audit)** *(TAUIL-Abd-Elilah · MIT)* | — | — | — | 0 | Per-node audit and repair toolkit for spiral-fit windings (tifxyz) evaluated against neighboring layers and surface predictions. |
 | **[vesuvius-automesh](https://github.com/spencerdavis-tx/vesuvius-automesh)** *(spencerdavis-tx · Unspecified)* | — | — | — | 0 | CPU-only, QC-gated automated surface harvesting pipeline producing 279 cm2 of checked Scroll 3 surface with failure records. |
+| **[VOLUTA: Seven Whole Scrolls Unrolled](https://github.com/AndreasHad04/voluta)** *(Andreas Hadjinicolaou · CC-BY-NC-4.0)* | — | — | — | 0 | Seven closed scrolls (PHerc. Paris 4, 139, 332, 842, 1451, 1667, MANB) as flat tifxyz meshes with a number for every turn, six of them with ink, each with a page in the browser. |
 | **[winding-ruler](https://github.com/pscamillo/winding-ruler)** *(pscamillo · Unspecified)* | — | — | — | 0 | Winding-pitch atlas across 36 scrolls plus qa_holescan for detecting silent z-slice loss in predict3d outputs. |
 | **[adambetka2/herculex#21 — Byte-Identical Fast CPU Tracing](https://github.com/adambetka2/herculex/pull/21)** *(mh0pe · MIT)* | — | — | — | — | Upstream PR accelerating HerculeX CPU unroll-trace (1.7–2.3x) and incremental kept-flow turn cuts (10,883 SHA-256 verified files). |
 | **[Community Large Segments Archive](http://dl.ash2txt.org/bruniss-uploads/)** *(Sean Johnson · CC BY-NC 4.0)* | — | — | — | — | Public archive of large community-traced scroll segments. |
@@ -242,6 +246,7 @@ Local and parametric registration pipelines aligning traced surfaces, labels, an
 | Resource | Last Release | Last Merge | Avg PR Stale (7 / 30 / 90 / 365d) | ★ Stars | Summary |
 | --- | :---: | :---: | :---: | ---: | --- |
 | **[fast-ink-maps](https://github.com/mh0pe/fast-ink-maps)** *(mh0pe · MIT)* | `2027-01-01` | `2026-12-31` | 0.0d / 0.0d / 0.0d / 0.0d | 0 | Blackwell B200/B300 CUDA Reader V5 + V3 ink-map renderer and on-card cutter (7.2–7.7x faster at 5 depths). |
+| **[KALAMOS: Ink Reader for Flattened Sheets](https://github.com/AndreasHad04/kalamos)** *(Andreas Hadjinicolaou · MIT)* | `2026-12-25` | — | — | 0 | One command that reads ink on flattened surface volumes with two nets (KALAMOS S: MIT weights, no reserved top third in its training), 105 test pages and an exam for other ink readers. |
 | **[inkrs](https://github.com/praveenperera/inkrs)** *(praveenperera · Unspecified)* | `2026-11-25` | `2026-11-25` | 7.0d / 8.3d / 0.7d / 0.7d | 1 | Fast native Rust multi-GPU inference engine supporting Vesuvius Challenge Reader V3 ink-detection models. |
 | 📜 **[ink-id](https://github.com/educelab/ink-id)** *(Stephen Parsons (EduceLab) · Unspecified)* | `2021-09-07` | — | — | 66 | EduceLab's foundational fragment ink-detection codebase for X-ray CT papyri. |
 | **[vesuvius-autoresearch](https://github.com/mojomast/vesuvius-autoresearch)** *(mojomast · Unspecified)* | — | `2026-05-29` | — / — / — / 0.0d | 8 | Autonomous evidence-gated experiment harness for ink-detection research with metric contracts and promotion checks. |
@@ -285,6 +290,7 @@ Open model weights, Greek letter classifiers, surface-patch benchmarks, crosswal
 | **[mh0pe/vesuvius-b2-greek-letter-reader](https://huggingface.co/mh0pe/vesuvius-b2-greek-letter-reader)** *(mh0pe · CC BY-NC 4.0)* | `2027-01-01` | — | — | — | Frozen 4-fold Greek letter recognition model (24 letters + blank, 4.82M params/checkpoint, ONNX/Safetensors). |
 | **[mh0pe/vesuvius-b2-greek-letter-reader-finetuned](https://huggingface.co/mh0pe/vesuvius-b2-greek-letter-reader-finetuned)** *(mh0pe · CC BY-NC 4.0)* | `2027-01-01` | — | — | — | B2 finetuned on 2,575 rolled-scroll letters and blank papyrus (blank false positives 62% -> 2%; left-out scroll accuracy 81% -> 89%). |
 | **[mh0pe/vesuvius-b2-greek-letter-reader-paired](https://huggingface.co/mh0pe/vesuvius-b2-greek-letter-reader-paired)** *(mh0pe · CC BY-NC 4.0)* | `2027-01-01` | — | — | — | Paired and single-view research adapters on frozen B2 features for damaged Greek letter crops. |
+| **[KOLLEMA: Crops with Numbered Sheets](https://huggingface.co/datasets/andreashad/kollema-windings)** *(Andreas Hadjinicolaou · MIT)* | `2026-12-31` | — | — | 0 | Training crops of Herculaneum scrolls in which every papyrus sheet carries its winding number, a further trained winding model v4, and a command that joins the crops of a winding net sheet by sheet. |
 | 📜 **[scrollprize/winding_surface_model_v4](https://huggingface.co/scrollprize/winding_surface_model_v4)** *(Vesuvius Challenge · See HF model card)* | `2026-12-31` | — | — | — | Version 4 winding surface model (WSM) checkpoint released by Vesuvius Challenge for spiral-sheet segmentation. |
 | **[Dreamskid/herculabels](https://huggingface.co/datasets/Dreamskid/herculabels)** *(Dreamskid · CC BY-NC 4.0)* | `2026-12-31` | — | — | — | Community-curated Herculaneum label dataset (version 2026.12.27.1). |
 | **[mh0pe/vesuvius-atlas-30k-crosswalk](https://huggingface.co/datasets/mh0pe/vesuvius-atlas-30k-crosswalk)** *(mh0pe · MIT)* | `2026-12-31` | — | — | — | Crosswalk table linking Qualzz20's ATLAS-30K layouts to 29,359 public prediction canvases across 36 specimens. |
@@ -446,28 +452,28 @@ python3 scripts/validate_catalog.py --category ink-detection-inference --kind to
 Exact verbatim output of `python3 scripts/validate_catalog.py --stats` (verified automatically by CI):
 
 ```text
-Total resources: 243
+Total resources: 249
 Official resources (📜): 59
 Categories: 12/12
 By category:
   official-portals-open-data: 11
   data-access-streaming-audits: 17
-  interactive-viewers-visualization: 20
-  segmentation-surface-tracing: 43
+  interactive-viewers-visualization: 21
+  segmentation-surface-tracing: 46
   mesh-repair-cutting-flattening: 15
   cross-scan-registration: 7
-  ink-detection-inference: 34
-  huggingface-models-datasets: 38
+  ink-detection-inference: 35
+  huggingface-models-datasets: 39
   papyrology-fusion-controls: 4
   formal-verification-reproducibility: 9
   papers-preprints-reports: 28
   competitions-milestones-community: 17
 By kind:
   portal: 6
-  tool: 86
-  viewer: 18
+  tool: 87
+  viewer: 19
   model: 49
-  dataset: 15
+  dataset: 19
   benchmark: 7
   proof: 3
   paper: 20

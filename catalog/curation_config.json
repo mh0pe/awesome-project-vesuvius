@@ -1,0 +1,426 @@
+{
+  "github_orgs": {
+    "ScrollPrize": {
+      "include_archived": false,
+      "exclude_repos": [
+        "scrollprize-website",
+        "awesome-scroll-tools",
+        "vesuvius-c",
+        "scrollrenderer",
+        "volume-cartographer",
+        "dinovol",
+        "vesuvius"
+      ],
+      "default_category": "official-portals-open-data",
+      "default_kind": "tool",
+      "default_author": "Vesuvius Challenge",
+      "overrides": {
+        "ScrollPrize/open-data": {
+          "id": "scrollprize-open-data-repo",
+          "title": "ScrollPrize/open-data",
+          "category": "official-portals-open-data",
+          "kind": "dataset",
+          "author": "Vesuvius Challenge",
+          "license": "CC BY-NC 4.0 (data)",
+          "summary": "Documentation and quick-start notebooks for the AWS Open Data Sponsored repository of Vesuvius Challenge micro-CT volumes and annotations."
+        },
+        "ScrollPrize/open-data-registry": {
+          "id": "scrollprize-open-data-registry",
+          "title": "ScrollPrize/open-data-registry",
+          "category": "official-portals-open-data",
+          "kind": "dataset",
+          "author": "Vesuvius Challenge / AWS Open Data",
+          "license": "Apache-2.0",
+          "summary": "ScrollPrize fork of the AWS Open Data Registry hosting dataset metadata entries for publicly available Vesuvius Challenge data."
+        },
+        "ScrollPrize/vc-delta3d": {
+          "id": "scrollprize-vc-delta3d",
+          "title": "ScrollPrize/vc-delta3d",
+          "category": "data-access-streaming-audits",
+          "kind": "tool",
+          "author": "Vesuvius Challenge",
+          "license": "MIT",
+          "summary": "Native C volumetric codec combining NG prediction and Delta3D directional predictors with SIMD kernels, entropy coding, and Python nanobind bindings."
+        },
+        "ScrollPrize/scroll2zarr": {
+          "id": "scrollprize-scroll2zarr",
+          "title": "ScrollPrize/scroll2zarr",
+          "category": "data-access-streaming-audits",
+          "kind": "tool",
+          "author": "Vesuvius Challenge",
+          "license": "GPL-3.0",
+          "summary": "Official ScrollPrize fork of tools for converting Herculaneum scroll TIFF stacks into OME-Zarr volumetric data stores."
+        },
+        "ScrollPrize/vesuvius-gui": {
+          "id": "scrollprize-vesuvius-gui",
+          "title": "ScrollPrize/vesuvius-gui",
+          "category": "interactive-viewers-visualization",
+          "kind": "viewer",
+          "author": "Vesuvius Challenge",
+          "license": "MPL-2.0",
+          "summary": "Official ScrollPrize fork of the GUI viewer for interactively browsing Vesuvius Challenge volumetric project data."
+        },
+        "ScrollPrize/neuroglancer": {
+          "id": "scrollprize-neuroglancer",
+          "title": "ScrollPrize/neuroglancer",
+          "category": "interactive-viewers-visualization",
+          "kind": "viewer",
+          "author": "Vesuvius Challenge",
+          "license": "Apache-2.0",
+          "summary": "Official ScrollPrize fork of Google's WebGL-based Neuroglancer viewer for streaming and inspecting large volumetric CT scans."
+        },
+        "ScrollPrize/vc3d-deps": {
+          "id": "scrollprize-vc3d-deps",
+          "title": "ScrollPrize/vc3d-deps",
+          "category": "interactive-viewers-visualization",
+          "kind": "tool",
+          "author": "Vesuvius Challenge",
+          "license": "Unspecified",
+          "summary": "Prebuilt cross-platform dependency containers and build recipes for compiling and running Volume Cartographer 3D (VC3D)."
+        }
+      }
+    },
+    "educelab": {
+      "include_archived": false,
+      "allow_repos": [
+        "EduceLab-Scrolls",
+        "OpenABF",
+        "herc-pipeline",
+        "registration-toolkit",
+        "volume-cartographer",
+        "quick-segment",
+        "ink-id"
+      ],
+      "exclude_repos": [
+        ".github",
+        "latex-template",
+        "homebrew-casks",
+        "homebrew-code",
+        "educelab-pymodule",
+        "copy-tool",
+        "educelab-labels",
+        "educelab-devices",
+        "sample-mounts",
+        "misha-capturing",
+        "samurai",
+        "open-source-consortium",
+        "ci-docker",
+        "vc-deps",
+        "libcore",
+        "smgl",
+        "pgs-recon",
+        "sfm-utils",
+        "spectral-analysis",
+        "preppy",
+        "calculators",
+        "educelab-docs",
+        "educelab-globus",
+        "educelab-hpc",
+        "educelab-imgproc",
+        "educelab-hercdb"
+      ],
+      "default_category": "segmentation-surface-tracing",
+      "default_kind": "tool",
+      "default_author": "EduceLab",
+      "overrides": {
+        "educelab/EduceLab-Scrolls": {
+          "id": "educelab-scrolls",
+          "title": "educelab/EduceLab-Scrolls",
+          "category": "official-portals-open-data",
+          "kind": "dataset",
+          "author": "EduceLab",
+          "license": "Unspecified",
+          "summary": "Official EduceLab repository accompanying the EduceLab-Scrolls dataset for verifiable recovery of text from Herculaneum papyri using X-ray CT."
+        },
+        "educelab/OpenABF": {
+          "id": "educelab-openabf",
+          "title": "OpenABF",
+          "category": "mesh-repair-cutting-flattening",
+          "kind": "tool",
+          "author": "EduceLab",
+          "license": "Apache-2.0",
+          "summary": "Single-header C++ library implementing angle-based flattening algorithms for virtual unwrapping of damaged cultural materials."
+        },
+        "educelab/herc-pipeline": {
+          "id": "educelab-herc-pipeline",
+          "title": "educelab/herc-pipeline",
+          "category": "cross-scan-registration",
+          "kind": "tool",
+          "author": "EduceLab",
+          "license": "All Rights Reserved",
+          "summary": "EduceLab Herculaneum processing pipeline for photogrammetry, spectral imaging, registration, and web dataset generation on Slurm clusters (proprietary LICENSE)."
+        },
+        "educelab/registration-toolkit": {
+          "id": "educelab-registration-toolkit",
+          "title": "educelab/registration-toolkit",
+          "category": "cross-scan-registration",
+          "kind": "tool",
+          "author": "EduceLab",
+          "license": "GPL-3.0",
+          "summary": "EduceLab toolkit for registering multipage, diachronic cultural-heritage imaging datasets."
+        }
+      }
+    }
+  },
+  "huggingface_authors": [
+    "scrollprize"
+  ],
+  "huggingface": {
+    "exclude_model_patterns": [
+      "^scrollprize/(toymodel|copy_displacement_latest|extrap_displacement_latest|ps256_copy_baseline|g256_compassrope|dinov2_ps|dinovol_v2_ps6|dinovol_v2_ps8_supcon|dinovol_8um|dinovol_ps8|fiber_dinoguided|fiber_selftrain|fiber_ink_4class|fiber_single_small|single_fiber_tiny|fiber_strip_small|fiber_hz_vt|surface_recto($|_verso$|_[0-9])|PHerc\\.1667-iteration-[0-4]$|timesformer_scroll5_|timesformer_large_scroll1_|sam2-photogrammetry|winding_surface_model($|_v2$))"
+    ],
+    "exclude_datasets": [],
+    "default_category": "huggingface-models-datasets",
+    "overrides": {
+      "datasets/scrollprize/profilometer": {
+        "id": "hf-scrollprize-profilometer",
+        "title": "scrollprize/profilometer",
+        "category": "huggingface-models-datasets",
+        "kind": "dataset",
+        "author": "Vesuvius Challenge",
+        "license": "CC BY-NC 4.0",
+        "summary": "Official Vesuvius Challenge profilometer dataset hosted on Hugging Face for surface geometry and physical papyrus modeling."
+      },
+      "scrollprize/dinovol_eval_surfaces": {
+        "id": "hf-scrollprize-dinovol-eval-surfaces",
+        "title": "scrollprize/dinovol_eval_surfaces",
+        "author": "Vesuvius Challenge",
+        "license": "See HF model card",
+        "summary": "Official DinoVol volumetric representation checkpoint for surface evaluation on Herculaneum micro-CT volumes."
+      },
+      "scrollprize/dinovol_v2_ps8_with_paris4_352500": {
+        "id": "hf-scrollprize-dinovol-v2-ps8-paris4",
+        "title": "scrollprize/dinovol_v2_ps8_with_paris4_352500",
+        "author": "Vesuvius Challenge",
+        "license": "MIT",
+        "summary": "DinoVol v2 3D self-supervised DINO-style backbone (patch size 8, step 352500) pretrained on Herculaneum micro-CT scans including PHerc. Paris 4."
+      },
+      "scrollprize/fiber_tracer_large": {
+        "id": "hf-scrollprize-fiber-tracer-large",
+        "title": "scrollprize/fiber_tracer_large",
+        "author": "Vesuvius Challenge",
+        "license": "See HF model card",
+        "summary": "Official large volumetric fiber-tracing checkpoint hosted by Vesuvius Challenge on Hugging Face."
+      },
+      "scrollprize/fiber_winding_distance_classifier": {
+        "id": "hf-scrollprize-fiber-winding-distance-classifier",
+        "title": "scrollprize/fiber_winding_distance_classifier",
+        "author": "Vesuvius Challenge",
+        "license": "See HF model card",
+        "summary": "Classifier predicting how many scroll windings separate two traced papyrus fibers at a crossing (classes 0, 1, 2, 3, and 4+) for the fiber winding solve."
+      },
+      "scrollprize/fold_probe": {
+        "id": "hf-scrollprize-fold-probe",
+        "title": "scrollprize/fold_probe",
+        "author": "Vesuvius Challenge",
+        "license": "See HF model card",
+        "summary": "Fold detector operating on frozen CT scan embeddings to predict fold probability, axial plane normal, and limb plane normals."
+      },
+      "scrollprize/ink-coverage-32um": {
+        "id": "hf-scrollprize-ink-coverage-32um",
+        "title": "scrollprize/ink-coverage-32um",
+        "author": "Vesuvius Challenge",
+        "license": "See HF model card",
+        "summary": "Official 32 µm ink-coverage prediction checkpoint hosted by Vesuvius Challenge on Hugging Face."
+      },
+      "scrollprize/ink_3d_dino_guided": {
+        "id": "hf-scrollprize-ink-3d-dino-guided",
+        "title": "scrollprize/ink_3d_dino_guided",
+        "author": "Vesuvius Challenge",
+        "license": "MIT",
+        "summary": "DINO-guided, self-distilled volumetric 3D ink segmentation model trained directly in 3D micro-CT of PHerc. Paris 4."
+      },
+      "scrollprize/ink_canonical_2um": {
+        "id": "hf-scrollprize-ink-canonical-2um",
+        "title": "scrollprize/ink_canonical_2um",
+        "author": "Vesuvius Challenge",
+        "license": "MIT",
+        "summary": "Canonical production 3D ResNet-152 ink-detection checkpoint at 2 µm resolution from the Vesuvius Challenge model registry."
+      },
+      "scrollprize/ink_detection_pipeline": {
+        "id": "hf-scrollprize-ink-detection-pipeline",
+        "title": "scrollprize/ink_detection_pipeline",
+        "author": "Vesuvius Challenge",
+        "license": "See HF model card",
+        "summary": "Official Hugging Face repository packaging the Grand Prize winning ink-detection inference pipeline with the vesuvius library."
+      },
+      "scrollprize/ink_paris4_3d_4.8um_gambiarra": {
+        "id": "hf-scrollprize-ink-paris4-3d-4.8um",
+        "title": "scrollprize/ink_paris4_3d_4.8um_gambiarra",
+        "author": "Vesuvius Challenge",
+        "license": "MIT",
+        "summary": "Residual 3D U-Net (~24.5M parameters) for voxel-level ink detection in PHerc. Paris 4, pooling normalized 2.4 µm CT crops to 4.8 µm."
+      },
+      "scrollprize/lasagna": {
+        "id": "hf-scrollprize-lasagna",
+        "title": "scrollprize/lasagna",
+        "author": "Vesuvius Challenge",
+        "license": "MIT",
+        "summary": "Official Lasagna volumetric model checkpoint released by Vesuvius Challenge on Hugging Face."
+      },
+      "scrollprize/lasagna-fiber": {
+        "id": "hf-scrollprize-lasagna-fiber",
+        "title": "scrollprize/lasagna-fiber",
+        "author": "Vesuvius Challenge",
+        "license": "See HF model card",
+        "summary": "Historical S1A single-branch 3D fiber-tracing checkpoints (SD1 and SD2) predicting fiber direction and presence from cubic CT patches."
+      },
+      "scrollprize/PHerc.1667-iteration-5": {
+        "id": "hf-scrollprize-pherc1667-iter5",
+        "title": "scrollprize/PHerc.1667-iteration-5",
+        "author": "Vesuvius Challenge",
+        "license": "MIT",
+        "summary": "Final 5/5 ablation ink-detection checkpoint trained on PHerc. 1667 segment l_2 with 33,061 labeled tiles."
+      },
+      "scrollprize/resnet50_3um_01122024": {
+        "id": "hf-scrollprize-resnet50-3um",
+        "title": "scrollprize/resnet50_3um_01122024",
+        "author": "Vesuvius Challenge",
+        "license": "See HF model card",
+        "summary": "3D ResNet-50 weights pretrained on PHerc. Paris 4 fragments and fragment hidden layers at ~3 µm resolution."
+      },
+      "scrollprize/resnet50_7.9um_scroll1_frags": {
+        "id": "hf-scrollprize-resnet50-7.9um",
+        "title": "scrollprize/resnet50_7.9um_scroll1_frags",
+        "author": "Vesuvius Challenge",
+        "license": "See HF model card",
+        "summary": "3D ResNet-50 weights pretrained on Scroll 1 and fragments at 7.9 µm resolution for ink-detection transfer learning."
+      },
+      "scrollprize/sheet_tracer_7pt_gap60": {
+        "id": "hf-scrollprize-sheet-tracer-7pt",
+        "title": "scrollprize/sheet_tracer_7pt_gap60",
+        "author": "Vesuvius Challenge",
+        "license": "See HF model card",
+        "summary": "Official 7-point papyrus sheet-tracer checkpoint (gap60) hosted by Vesuvius Challenge on Hugging Face."
+      },
+      "scrollprize/stos": {
+        "id": "hf-scrollprize-stos",
+        "title": "scrollprize/stos",
+        "author": "Vesuvius Challenge",
+        "license": "MIT",
+        "summary": "Official 25.57M-parameter EMA teacher 3D ink-detection checkpoint for the vesuvius.ink_detection.stos pipeline."
+      },
+      "scrollprize/surface_m7_nnunet": {
+        "id": "hf-scrollprize-surface-m7-nnunet",
+        "title": "scrollprize/surface_m7_nnunet",
+        "author": "Vesuvius Challenge",
+        "license": "Apache-2.0",
+        "summary": "nnU-Net v2 surface segmentation model (component m7) from the 1st-place Vesuvius surface detection solution."
+      },
+      "scrollprize/timesformer_GP_scroll1": {
+        "id": "hf-scrollprize-timesformer-gp-scroll1",
+        "title": "scrollprize/timesformer_GP_scroll1",
+        "author": "Vesuvius Challenge",
+        "license": "See HF model card",
+        "summary": "Official Hugging Face weights for the 2023 Vesuvius Challenge Grand Prize winning TimeSformer ink-detection model."
+      },
+      "scrollprize/winding_model_9um": {
+        "id": "hf-scrollprize-winding-model-9um",
+        "title": "scrollprize/winding_model_9um",
+        "author": "Vesuvius Challenge",
+        "license": "See HF model card",
+        "summary": "Official 9 µm winding-field prediction checkpoint hosted by Vesuvius Challenge on Hugging Face."
+      },
+      "scrollprize/winding_surface_model_v3": {
+        "id": "hf-scrollprize-winding-surface-v3",
+        "title": "scrollprize/winding_surface_model_v3",
+        "author": "Vesuvius Challenge",
+        "license": "See HF model card",
+        "summary": "Version 3 winding surface model (WSM) checkpoint released by Vesuvius Challenge for spiral-sheet segmentation."
+      },
+      "scrollprize/winding_surface_model_v4": {
+        "id": "hf-scrollprize-winding-surface-v4",
+        "title": "scrollprize/winding_surface_model_v4",
+        "author": "Vesuvius Challenge",
+        "license": "See HF model card",
+        "summary": "Version 4 winding surface model (WSM) checkpoint released by Vesuvius Challenge for spiral-sheet segmentation."
+      }
+    }
+  },
+  "community_projects_source": {
+    "repo": "ScrollPrize/villa",
+    "path": "scrollprize.org/docs/20_community_projects.md",
+    "ignored_community_urls": [
+      "https://onedrive.live.com/?authkey=%21ALfVTOHQOkbecQ0&id=D6F698278C30CB3E%212310&cid=D6F698278C30CB3E",
+      "https://docs.google.com/document/d/1SX83Dhz5sJXHhSRbADcNxUmuH53BypLRny01rbizK8I/edit?usp=sharing",
+      "http://37.19.207.113:5174/",
+      "http://37.19.207.113:5173/?mode=segment&segment=20230702185753",
+      "https://web.archive.org/web/20241230173950/https://github.com/lukeboi/scroll-viewer",
+      "https://web.archive.org/web/20241225210819/https://github.com/lukeboi/scroll-first-letters",
+      "https://educelab.engr.uky.edu/",
+      "https://napari.org/stable/",
+      "https://dl.ash2txt.org/bruniss-uploads/",
+      "https://github.com/ScrollPrize/villa/tree/main/deprecated/vesuvius-c",
+      "https://github.com/ScrollPrize/villa/issues/1211",
+      "https://github.com/ScrollPrize/villa/issues/1183",
+      "https://github.com/ScrollPrize/villa/issues/1114",
+      "https://github.com/ScrollPrize/villa/issues/1272",
+      "https://github.com/ScrollPrize/villa/pull/1253",
+      "https://github.com/ScrollPrize/villa/pull/999",
+      "https://github.com/ScrollPrize/villa/pull/1020",
+      "https://github.com/ScrollPrize/villa/pull/1021",
+      "https://github.com/ScrollPrize/villa/pull/1025",
+      "https://github.com/ScrollPrize/villa/pull/1285",
+      "https://github.com/Hob3rMallow/scrollfiesta_public/pull/4",
+      "https://github.com/pscamillo/winding-ruler/blob/main/concordance/qa_holescan.py",
+      "https://github.com/DarthCeltic/argus/blob/main/docs/PUBLIC_RUN.md",
+      "https://github.com/scrollprize/vesuvius",
+      "https://github.com/younader/Vesuvius-Grandprize-Winner"
+    ],
+    "ignored_url_substrings": [
+      "discord.com/channels/",
+      "discordapp.com/channels/"
+    ],
+    "section_category_map": {
+      "visualization": "interactive-viewers-visualization",
+      "ink detection": "ink-detection-inference",
+      "fragment-based ink detection": "ink-detection-inference",
+      "3d ink detection": "ink-detection-inference",
+      "scroll segments-based ink detection": "ink-detection-inference",
+      "segmentation": "segmentation-surface-tracing",
+      "data": "data-access-streaming-audits",
+      "reports": "papers-preprints-reports",
+      "other": "data-access-streaming-audits",
+      "tools": "segmentation-surface-tracing",
+      "materials": "segmentation-surface-tracing"
+    },
+    "overrides": {
+      "https://github.com/ttendoscopie-creator/eligible-spiral-dataset": {
+        "id": "eligible-spiral-dataset",
+        "title": "eligible-spiral-dataset",
+        "category": "segmentation-surface-tracing",
+        "kind": "dataset",
+        "author": "ttendoscopie-creator",
+        "license": "MIT",
+        "summary": "Survey of published assets for the 13 Grand-Prize-eligible Herculaneum scrolls and tooling to assemble a fit_spiral dataset."
+      },
+      "https://github.com/TAUIL-Abd-Elilah/spiral-winding-audit": {
+        "id": "spiral-winding-audit",
+        "title": "spiral-winding-audit",
+        "category": "segmentation-surface-tracing",
+        "kind": "tool",
+        "author": "TAUIL-Abd-Elilah",
+        "license": "MIT",
+        "summary": "Per-node audit and repair toolkit for spiral-fit windings (tifxyz) evaluated against neighboring layers and surface predictions."
+      },
+      "https://github.com/Bullo27/first-letters-survey": {
+        "id": "first-letters-survey",
+        "title": "first-letters-survey",
+        "category": "ink-detection-inference",
+        "kind": "tool",
+        "author": "Bullo27",
+        "license": "MIT",
+        "summary": "End-to-end pipeline and survey running 9 µm ink maps on freshly grown patches across First-Letters-eligible Vesuvius Challenge scrolls."
+      },
+      "https://github.com/DarthCeltic/argus": {
+        "id": "darthceltic-argus",
+        "title": "DarthCeltic/argus",
+        "category": "data-access-streaming-audits",
+        "kind": "tool",
+        "author": "DarthCeltic",
+        "license": "Apache-2.0",
+        "summary": "Provenance-aware local instrument for auditing and managing Herculaneum scroll micro-CT workflows."
+      }
+    }
+  }
+}

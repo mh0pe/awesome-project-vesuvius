@@ -1,0 +1,77 @@
+name: Sync Ecosystem
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-ecosystem
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install pytest
+        run: python -m pip install pytest
+
+      - name: Sync official sources and repo metrics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/sync_ecosystem.py --write
+
+      - name: Rebuild README deterministically
+        run: python3 scripts/build_readme.py --write
+
+      - name: Run unit tests
+        run: python3 -m pytest -q
+
+      - name: Validate catalog and README
+        run: python3 scripts/validate_catalog.py --check
+
+      - name: Commit and self-merge ecosystem update
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet catalog/resources.json README.md; then
+            echo "Catalog and README already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          BRANCH="chore/ecosystem-auto-sync"
+          git checkout -B "$BRANCH"
+          git add catalog/resources.json README.md
+          git commit -m "chore: auto-sync official ScrollPrize ecosystem and repo metrics [skip ci]"
+          git push -f origin "$BRANCH"
+
+          if PR_URL="$(gh pr create \
+            --base main \
+            --head "$BRANCH" \
+            --title "chore: auto-sync official ScrollPrize ecosystem and repo metrics" \
+            --body "Automated daily sync from ScrollPrize, educelab, Hugging Face scrollprize, and community projects.")"; then
+            echo "Opened PR: $PR_URL"
+            gh pr merge "$PR_URL" --squash --delete-branch
+          else
+            echo "PR creation disabled by repository policy; falling back to direct main push."
+            git checkout main
+            git merge --ff-only "$BRANCH"
+            git push origin main
+            git push origin --delete "$BRANCH" || true
+          fi

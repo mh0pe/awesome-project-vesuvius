@@ -5,11 +5,14 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
+from collections.abc import Mapping, Sequence
+import datetime
 import json
+import math
 from pathlib import Path
 import re
 import sys
-from typing import Sequence
+from typing import Any
 import urllib.parse
 
 CATEGORIES: tuple[str, ...] = (
@@ -57,6 +60,38 @@ REQUIRED_FIELDS: tuple[str, ...] = (
     "summary",
 )
 
+OFFICIAL_BADGE = "📜"
+METRIC_DATE_FIELDS: tuple[str, ...] = ("last_release_date", "last_merge_date")
+PR_STALE_WINDOWS: tuple[tuple[str, int], ...] = (
+    ("pr_stale_days_7d", 7),
+    ("pr_stale_days_30d", 30),
+    ("pr_stale_days_90d", 90),
+    ("pr_stale_days_365d", 365),
+)
+PR_STALE_FIELDS: tuple[str, ...] = tuple(f for f, _ in PR_STALE_WINDOWS)
+REQUIRED_ENTRY_KEYS: frozenset[str] = frozenset(
+    (
+        *REQUIRED_FIELDS,
+        "official",
+        *METRIC_DATE_FIELDS,
+        *PR_STALE_FIELDS,
+        "stars",
+        "metrics_updated_at",
+    )
+)
+
+_OFFICIAL_LOOKALIKE_SUBSTRINGS: tuple[str, ...] = (
+    "/pull/",
+    "/issues/",
+    "/community-uploads/",
+    "/bruniss-uploads/",
+    "/discussion/",
+    "kaggle.com/code/",
+    "kaggle.com/datasets/",
+    "github.com/mh0pe/",
+    "huggingface.co/mh0pe/",
+)
+
 REQUIRED_LINE_1_PREFIX = "# Awesome Project Vesuvius"
 CANONICAL_CROSSLINK_BAR = (
     "*Part of my **Vesuvius Challenge** open-source portfolio: "
@@ -72,6 +107,7 @@ CANONICAL_CROSSLINK_BAR = (
 )
 
 _ID_RE = re.compile(r"^[a-z0-9][a-z0-9._-]*$")
+_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _FENCE_OPEN_RE = re.compile(r"^\s*(`{3,}|~{3,})(.*)$")
 _HEADING_RE = re.compile(r"^#{1,6}\s+(.+?)\s*$")
 _LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
@@ -92,6 +128,52 @@ def is_valid_http_url(url: str) -> bool:
     return True
 
 
+def is_valid_iso_date(val: str) -> bool:
+    """Return True if ``val`` is a real ``YYYY-MM-DD`` calendar date."""
+    if not _DATE_RE.match(val):
+        return False
+    try:
+        datetime.date.fromisoformat(val)
+    except ValueError:
+        return False
+    return True
+
+
+def _date_desc_key(val: str | None) -> tuple[int, int]:
+    if val is None:
+        return (1, 0)
+    return (0, -int(val.replace("-", "")))
+
+
+def _float_asc_key(val: float | None) -> tuple[int, float]:
+    if val is None:
+        return (1, 0.0)
+    return (0, float(val))
+
+
+def _int_desc_key(val: int | None) -> tuple[int, int]:
+    if val is None:
+        return (1, 0)
+    return (0, -int(val))
+
+
+def entry_sort_key(entry: Mapping[str, object]) -> tuple[object, ...]:
+    """Return the canonical deterministic sort key for a catalog entry."""
+    return (
+        CATEGORIES.index(str(entry["category"])),
+        _date_desc_key(entry.get("last_release_date")),  # type: ignore[arg-type]
+        _date_desc_key(entry.get("last_merge_date")),  # type: ignore[arg-type]
+        _float_asc_key(entry.get("pr_stale_days_7d")),  # type: ignore[arg-type]
+        _float_asc_key(entry.get("pr_stale_days_30d")),  # type: ignore[arg-type]
+        _float_asc_key(entry.get("pr_stale_days_90d")),  # type: ignore[arg-type]
+        _float_asc_key(entry.get("pr_stale_days_365d")),  # type: ignore[arg-type]
+        _int_desc_key(entry.get("stars")),  # type: ignore[arg-type]
+        0 if entry.get("official") is True else 1,
+        str(entry["title"]).casefold(),
+        str(entry["id"]),
+    )
+
+
 def github_slug(heading_md: str, seen: dict[str, int]) -> str:
     """Compute a GitHub-compatible heading anchor slug with duplicate suffixes."""
     text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", heading_md.strip())
@@ -104,7 +186,7 @@ def github_slug(heading_md: str, seen: dict[str, int]) -> str:
     return slug if count == 0 else f"{slug}-{count}"
 
 
-def load_catalog(catalog_path: Path) -> list[dict[str, str]]:
+def load_catalog(catalog_path: Path) -> list[dict[str, Any]]:
     """Load catalog JSON and verify it is a list."""
     raw = json.loads(catalog_path.read_text(encoding="utf-8"))
     if not isinstance(raw, list):
@@ -113,7 +195,7 @@ def load_catalog(catalog_path: Path) -> list[dict[str, str]]:
 
 
 def validate_catalog_entries(entries: Sequence[object]) -> list[str]:
-    """Validate schema, uniqueness, enums, and URLs for all catalog entries."""
+    """Validate exact 17-key schema, uniqueness, enums, URLs, guardrails, and sort order."""
     errors: list[str] = []
     if not entries:
         return ["catalog/resources.json must not be empty"]
@@ -127,15 +209,24 @@ def validate_catalog_entries(entries: Sequence[object]) -> list[str]:
             errors.append(f"{label}: expected JSON object")
             continue
 
-        missing = [field for field in REQUIRED_FIELDS if field not in entry]
+        keys = set(entry.keys())
+        missing = sorted(REQUIRED_ENTRY_KEYS - keys)
+        extra = sorted(keys - REQUIRED_ENTRY_KEYS)
         if missing:
             errors.append(f"{label}: missing required field(s): {', '.join(missing)}")
+        if extra:
+            errors.append(f"{label}: unexpected extra field(s): {', '.join(extra)}")
+        if missing:
             continue
 
         for field in REQUIRED_FIELDS:
             val = entry[field]
             if not isinstance(val, str) or not val.strip():
                 errors.append(f"{label}.{field}: must be a non-empty string")
+
+        title = entry["title"]
+        if isinstance(title, str) and OFFICIAL_BADGE in title:
+            errors.append(f"{label}.title: must not contain {OFFICIAL_BADGE}")
 
         entry_id = entry["id"]
         if isinstance(entry_id, str) and entry_id.strip():
@@ -160,6 +251,56 @@ def validate_catalog_entries(entries: Sequence[object]) -> list[str]:
             elif url in seen_urls:
                 errors.append(f"{label}.url: duplicate url {url!r}")
             seen_urls.add(url)
+
+        official = entry["official"]
+        if type(official) is not bool:
+            errors.append(f"{label}.official: must be a boolean")
+        elif official is True and isinstance(url, str):
+            url_lower = url.lower()
+            for marker in _OFFICIAL_LOOKALIKE_SUBSTRINGS:
+                if marker in url_lower:
+                    errors.append(
+                        f"{label}.official: URL {url!r} matches non-official pattern {marker!r}"
+                    )
+                    break
+
+        for field in METRIC_DATE_FIELDS:
+            val = entry[field]
+            if val is not None and (not isinstance(val, str) or not is_valid_iso_date(val)):
+                errors.append(f"{label}.{field}: must be null or a valid YYYY-MM-DD date")
+
+        for field, window_days in PR_STALE_WINDOWS:
+            val = entry[field]
+            if val is None:
+                continue
+            if (
+                not isinstance(val, (int, float))
+                or isinstance(val, bool)
+                or not math.isfinite(val)
+                or not (0.0 <= float(val) <= float(window_days))
+            ):
+                errors.append(
+                    f"{label}.{field}: must be null or a finite number in [0, {window_days}]"
+                )
+
+        stars = entry["stars"]
+        if stars is not None and (type(stars) is not int or stars < 0):
+            errors.append(f"{label}.stars: must be null or a non-negative integer")
+
+        updated_at = entry["metrics_updated_at"]
+        if not isinstance(updated_at, str) or not is_valid_iso_date(updated_at):
+            errors.append(f"{label}.metrics_updated_at: must be a valid YYYY-MM-DD date")
+
+    if not errors:
+        for idx in range(len(entries) - 1):
+            cur = entries[idx]
+            nxt = entries[idx + 1]
+            if entry_sort_key(cur) > entry_sort_key(nxt):  # type: ignore[arg-type]
+                errors.append(
+                    f"entry[{idx}] ({cur['id']!r}) is out of order before "  # type: ignore[index]
+                    f"entry[{idx + 1}] ({nxt['id']!r}) under canonical sort order"  # type: ignore[index]
+                )
+                break
 
     return errors
 
@@ -205,14 +346,24 @@ def _scan_markdown_headings_and_fences(
     return slugs, non_fenced, errors
 
 
+def _find_url_match(url: str, text: str) -> re.Match[str] | None:
+    """Return the first complete URL-token match for ``url`` in ``text``."""
+    pattern = re.escape(url) + r'(?=[\s)\]">\',|]|$)'
+    return re.search(pattern, text)
+
+
 def _url_present_in_text(url: str, text: str) -> bool:
     """Return True if ``url`` appears as a complete URL token in ``text``."""
-    pattern = re.escape(url) + r'(?=[\s)\]">\',|]|$)'
-    return re.search(pattern, text) is not None
+    return _find_url_match(url, text) is not None
 
 
-def validate_readme(readme_path: Path, entries: Sequence[dict[str, str]]) -> list[str]:
-    """Validate README header lines, fences, links, anchors, and catalog coverage."""
+def validate_readme(
+    readme_path: Path,
+    entries: Sequence[Mapping[str, Any]],
+    *,
+    check_render: bool = True,
+) -> list[str]:
+    """Validate README header lines, fences, links, anchors, ordering, badges, and render."""
     errors: list[str] = []
     root = readme_path.parent.resolve()
     text = readme_path.read_text(encoding="utf-8")
@@ -268,22 +419,81 @@ def validate_readme(readme_path: Path, entries: Sequence[dict[str, str]]) -> lis
                         f"{readme_path}:{lineno}: broken cross-file anchor {raw_target}"
                     )
 
+    table_rows = [
+        (lineno, line)
+        for lineno, line in non_fenced
+        if line.lstrip().startswith("|")
+    ]
+    prev_pos: tuple[int, int] | None = None
+
     for entry in entries:
         url = entry.get("url", "")
-        if isinstance(url, str) and url and not _url_present_in_text(url, text):
-            entry_id = entry.get("id", "<unknown>")
+        entry_id = entry.get("id", "<unknown>")
+        if not isinstance(url, str) or not url:
+            continue
+
+        official = entry.get("official")
+        table_matches: list[tuple[int, int, str]] = []
+        for lineno, line in table_rows:
+            match = _find_url_match(url, line)
+            if match is not None:
+                table_matches.append((lineno, match.start(), line))
+                if official is True and OFFICIAL_BADGE not in line:
+                    errors.append(
+                        f"{readme_path}:{lineno}: official entry {entry_id!r} missing "
+                        f"{OFFICIAL_BADGE} badge in table row"
+                    )
+                elif official is False and OFFICIAL_BADGE in line:
+                    errors.append(
+                        f"{readme_path}:{lineno}: non-official entry {entry_id!r} must not "
+                        f"have {OFFICIAL_BADGE} badge in table row"
+                    )
+
+        pos: tuple[int, int] | None = None
+        if table_matches:
+            pos = (table_matches[0][0], table_matches[0][1])
+        else:
+            for lineno, line in non_fenced:
+                match = _find_url_match(url, line)
+                if match is not None:
+                    pos = (lineno, match.start())
+                    break
+
+        if pos is None:
             errors.append(f"{readme_path}: missing catalog URL for {entry_id!r}: {url}")
+            continue
+
+        if prev_pos is not None and pos <= prev_pos:
+            errors.append(
+                f"{readme_path}:{pos[0]}: catalog URL for {entry_id!r} appears out of order "
+                f"(expected after line {prev_pos[0]})"
+            )
+        prev_pos = pos
+
+    if check_render and not errors:
+        try:
+            from scripts.build_readme import render_readme
+        except ImportError:
+            from build_readme import render_readme  # type: ignore[no-redef]
+        expected = render_readme(entries)
+        if text != expected:
+            errors.append(
+                f"{readme_path}: README does not match deterministic render "
+                "(run: python3 scripts/build_readme.py --write)"
+            )
 
     return errors
 
 
-def format_stats(entries: Sequence[dict[str, str]]) -> str:
+def format_stats(entries: Sequence[Mapping[str, Any]]) -> str:
     """Render deterministic summary statistics for the catalog."""
     cat_counts = Counter(e["category"] for e in entries)
     kind_counts = Counter(e["kind"] for e in entries)
+    official_count = sum(1 for e in entries if e.get("official") is True)
 
     lines = [
         f"Total resources: {len(entries)}",
+        f"Official resources ({OFFICIAL_BADGE}): {official_count}",
         f"Categories: {len(cat_counts)}/{len(CATEGORIES)}",
         "By category:",
     ]
@@ -296,16 +506,18 @@ def format_stats(entries: Sequence[dict[str, str]]) -> str:
 
 
 def filter_entries(
-    entries: Sequence[dict[str, str]],
+    entries: Sequence[dict[str, Any]],
     category: str | None = None,
     kind: str | None = None,
-) -> list[dict[str, str]]:
-    """Filter catalog entries by optional ``category`` and ``kind``."""
+    official_only: bool = False,
+) -> list[dict[str, Any]]:
+    """Filter catalog entries by optional ``category``, ``kind``, and ``official_only``."""
     return [
         entry
         for entry in entries
         if (category is None or entry["category"] == category)
         and (kind is None or entry["kind"] == kind)
+        and (not official_only or entry.get("official") is True)
     ]
 
 
@@ -329,12 +541,12 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--check",
         action="store_true",
-        help="Validate catalog schema, README rules, links, fences, and URL coverage.",
+        help="Validate catalog schema, sort order, README rules, links, fences, and render.",
     )
     parser.add_argument(
         "--stats",
         action="store_true",
-        help="Print deterministic resource counts by category and kind.",
+        help="Print deterministic resource counts by category, kind, and official badge.",
     )
     parser.add_argument(
         "--category",
@@ -345,6 +557,11 @@ def build_parser() -> argparse.ArgumentParser:
         "--kind",
         default=None,
         help="Filter catalog entries by exact kind (outputs JSON).",
+    )
+    parser.add_argument(
+        "--official-only",
+        action="store_true",
+        help="Filter catalog entries to official resources only (outputs JSON).",
     )
     return parser
 
@@ -367,7 +584,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         return 1
 
     do_check = args.check or (
-        not args.stats and args.category is None and args.kind is None
+        not args.stats
+        and args.category is None
+        and args.kind is None
+        and not args.official_only
     )
 
     if do_check:
@@ -383,8 +603,13 @@ def main(argv: Sequence[str] | None = None) -> int:
     if args.stats:
         print(format_stats(entries))
 
-    if args.category is not None or args.kind is not None:
-        matched = filter_entries(entries, category=args.category, kind=args.kind)
+    if args.category is not None or args.kind is not None or args.official_only:
+        matched = filter_entries(
+            entries,
+            category=args.category,
+            kind=args.kind,
+            official_only=args.official_only,
+        )
         print(json.dumps(matched, indent=2, ensure_ascii=False))
 
     return 0

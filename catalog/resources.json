@@ -1,0 +1,2052 @@
+[
+  {
+    "id": "scrollprize-home",
+    "title": "Vesuvius Challenge Official Portal",
+    "category": "official-portals-open-data",
+    "kind": "portal",
+    "url": "https://scrollprize.org/",
+    "author": "Vesuvius Challenge",
+    "license": "CC BY-NC 4.0 (data)",
+    "summary": "Official portal for prizes, news, documentation, tutorials, and open-science updates for reading the Herculaneum papyri."
+  },
+  {
+    "id": "scrollprize-open-data",
+    "title": "Vesuvius Challenge Open Data",
+    "category": "official-portals-open-data",
+    "kind": "dataset",
+    "url": "https://scrollprize.org/data",
+    "author": "Vesuvius Challenge / EduceLab",
+    "license": "CC BY-NC 4.0",
+    "summary": "Official catalog and access instructions for micro-CT scans, fragment volumes, surface meshes, and volumetric annotations."
+  },
+  {
+    "id": "scrollprize-community-projects",
+    "title": "Awesome Scroll Tools (Official Community Projects)",
+    "category": "official-portals-open-data",
+    "kind": "portal",
+    "url": "https://scrollprize.org/community_projects",
+    "author": "Vesuvius Challenge Community",
+    "license": "MIT",
+    "summary": "Official Vesuvius Challenge directory of awarded open-source community tools, materials, reports, and visualizations."
+  },
+  {
+    "id": "scrollprize-villa",
+    "title": "ScrollPrize/villa",
+    "category": "official-portals-open-data",
+    "kind": "tool",
+    "url": "https://github.com/ScrollPrize/villa",
+    "author": "Vesuvius Challenge",
+    "license": "MIT",
+    "summary": "Core Vesuvius Challenge monorepo housing the vesuvius Python library, Volume Cartographer (VC3D), foundation tooling, and volume registration."
+  },
+  {
+    "id": "scrollprize-data-browser-pherc0139",
+    "title": "ScrollPrize Data Browser (PHerc0139 example)",
+    "category": "official-portals-open-data",
+    "kind": "portal",
+    "url": "https://scrollprize.org/data_browser/PHerc0139",
+    "author": "Vesuvius Challenge",
+    "license": "CC BY-NC 4.0 (data)",
+    "summary": "Interactive web browser for inspecting open-data scroll scans, pyramid levels, surface predictions, and metadata."
+  },
+  {
+    "id": "scroll1-finished-cubes",
+    "title": "Scroll 1 Volumetric Sheet Annotation Cubes (Finished)",
+    "category": "official-portals-open-data",
+    "kind": "material",
+    "url": "https://dl.ash2txt.org/full-scrolls/Scroll1/PHercParis4.volpkg/seg-volumetric-labels/finished_cubes/",
+    "author": "Vesuvius Challenge",
+    "license": "CC BY-NC 4.0",
+    "summary": "Official finished 3D sheet instance annotation cubes released for training volumetric segmentation models."
+  },
+  {
+    "id": "scroll1-open-cubes",
+    "title": "Scroll 1 Volumetric Sheet Annotation Cubes (Open)",
+    "category": "official-portals-open-data",
+    "kind": "material",
+    "url": "https://dl.ash2txt.org/full-scrolls/Scroll1/PHercParis4.volpkg/seg-volumetric-labels/cubes/",
+    "author": "Vesuvius Challenge",
+    "license": "CC BY-NC 4.0",
+    "summary": "Additional Scroll 1 sub-volumes published for community sheet instance annotation."
+  },
+  {
+    "id": "scroll1-denoised-ce-volumes",
+    "title": "Denoised and Contrast-Enhanced Scroll Volumes",
+    "category": "official-portals-open-data",
+    "kind": "material",
+    "url": "https://dl.ash2txt.org/full-scrolls/Scroll1/PHercParis4.volpkg/volumes_denoised_ce/",
+    "author": "Vesuvius Challenge",
+    "license": "CC BY-NC 4.0",
+    "summary": "Public denoised and contrast-enhanced volumetric CT data directory following the standard open-data volpkg layout."
+  },
+  {
+    "id": "vesuvius-python",
+    "title": "vesuvius (Python Data Library)",
+    "category": "data-access-streaming-audits",
+    "kind": "tool",
+    "url": "https://github.com/scrollprize/vesuvius",
+    "author": "Vesuvius Challenge",
+    "license": "MIT",
+    "summary": "Official Python library for streaming and accessing Vesuvius Challenge scroll CT volumes without storing terabytes locally."
+  },
+  {
+    "id": "vesuvius-c",
+    "title": "vesuvius-c",
+    "category": "data-access-streaming-audits",
+    "kind": "tool",
+    "url": "https://github.com/ScrollPrize/villa/tree/main/vesuvius-c",
+    "author": "Vesuvius Challenge",
+    "license": "MIT",
+    "summary": "Legacy C library for accessing Vesuvius Challenge data (deprecated in favor of the vesuvius Python library and VC3D)."
+  },
+  {
+    "id": "vesuvius-phalanx",
+    "title": "vesuvius-phalanx",
+    "category": "data-access-streaming-audits",
+    "kind": "tool",
+    "url": "https://github.com/mvrcii/phalanx",
+    "author": "Marcel Roth",
+    "license": "Unspecified",
+    "summary": "Python library and CLI providing flexible access to volume and fragment scroll data."
+  },
+  {
+    "id": "llfio-chunkloader",
+    "title": "llfio-chunkloader",
+    "category": "data-access-streaming-audits",
+    "kind": "tool",
+    "url": "https://github.com/climbmax123/LLFIOCunkloadingTestingAndBenching",
+    "author": "climbmax123",
+    "license": "Unspecified",
+    "summary": "C++ LLFIO-based (x, y, z) chunk loader benchmarked for faster, lower-overhead volumetric access than Zarr."
+  },
+  {
+    "id": "scroll-data-preprocessing",
+    "title": "scroll-data-preprocessing",
+    "category": "data-access-streaming-audits",
+    "kind": "tool",
+    "url": "https://github.com/usc-caisplusplus/scroll-data-preprocessing",
+    "author": "USC CAIS++",
+    "license": "Unspecified",
+    "summary": "Data preprocessing pipeline converting scroll datasets into Zarr format for faster ink-detection training."
+  },
+  {
+    "id": "scroll-data-audit",
+    "title": "scroll-data-audit",
+    "category": "data-access-streaming-audits",
+    "kind": "benchmark",
+    "url": "https://github.com/Bullo27/scroll-data-audit",
+    "author": "Matteo Bulloni",
+    "license": "Unspecified",
+    "summary": "Open-data integrity auditor reconciling catalog metadata.json against Zarr arrays, filenames, scan metadata, and pyramid consistency."
+  },
+  {
+    "id": "vesuvius-catalog",
+    "title": "vesuvius-catalog",
+    "category": "data-access-streaming-audits",
+    "kind": "tool",
+    "url": "https://github.com/Schurkai/vesuvius-catalog",
+    "author": "Schurkai",
+    "license": "Unspecified",
+    "summary": "Scriptable catalog CLI/library resolving S3/HTTPS URLs, sample assets, and OME-Zarr v2 openers under zarr-python 3."
+  },
+  {
+    "id": "vesuvius-basic-compression",
+    "title": "vesuvius_basic_compression",
+    "category": "data-access-streaming-audits",
+    "kind": "tool",
+    "url": "https://github.com/OliverDaubney/vesuvius_basic_compression",
+    "author": "Oliver Daubney",
+    "license": "Unspecified",
+    "summary": "Scripts to compress and mask scroll CT volumes for substantially reduced local storage footprints."
+  },
+  {
+    "id": "vesuvius-build",
+    "title": "vesuvius-build",
+    "category": "data-access-streaming-audits",
+    "kind": "tool",
+    "url": "https://github.com/spelufo/vesuvius-build/tree/main",
+    "author": "Santiago Pelufo",
+    "license": "Unspecified",
+    "summary": "Scripts converting TIFF stacks into progressive grid cells or HDF5 volumes for Ilastik and large-scale loading."
+  },
+  {
+    "id": "vesuvius-image",
+    "title": "vesuvius_image",
+    "category": "data-access-streaming-audits",
+    "kind": "tool",
+    "url": "https://github.com/caethan/vesuvius_image",
+    "author": "Brett Olsen",
+    "license": "Unspecified",
+    "summary": "Utility for storing, viewing, and efficiently loading TIFF stacks via Zarr (later integrated into Khartes)."
+  },
+  {
+    "id": "vesuvius-data-download",
+    "title": "VesuviusDataDownload",
+    "category": "data-access-streaming-audits",
+    "kind": "tool",
+    "url": "https://github.com/JamesDarby345/VesuviusDataDownload",
+    "author": "James Darby",
+    "license": "Unspecified",
+    "summary": "rclone helper scripts for fast, reliable downloads of large Vesuvius Challenge scroll datasets."
+  },
+  {
+    "id": "vesuvius-accelerators",
+    "title": "vesuvius-accelerators",
+    "category": "data-access-streaming-audits",
+    "kind": "tool",
+    "url": "https://github.com/mh0pe/vesuvius-accelerators",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Shared vesuvius_core package, portable C/OpenMP CT kernels, refcounted segment reader, memory guard, and Stage-2 tile screening."
+  },
+  {
+    "id": "villa-pr-3246",
+    "title": "ScrollPrize/villa#3246 — Chunk-Grouped Zarr Sampling & Exact uint8 Stats",
+    "category": "data-access-streaming-audits",
+    "kind": "tool",
+    "url": "https://github.com/ScrollPrize/villa/pull/3246",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Upstream PR introducing chunk-grouped Zarr intensity sampling and exact 256-bin uint8 histogram statistics."
+  },
+  {
+    "id": "villa-pr-3249",
+    "title": "ScrollPrize/villa#3249 — Safe mmap WSM Checkpoint Loading",
+    "category": "data-access-streaming-audits",
+    "kind": "tool",
+    "url": "https://github.com/ScrollPrize/villa/pull/3249",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Upstream PR loading WSM checkpoints with weights_only=True and mmap=True for 3.65x faster load and 3.68x lower peak RAM."
+  },
+  {
+    "id": "vc3d",
+    "title": "VC3D (Volume Cartographer in Villa)",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/ScrollPrize/villa/tree/main/volume-cartographer",
+    "author": "Vesuvius Challenge",
+    "license": "MIT",
+    "summary": "Interactive 3D application for viewing, segmenting, editing, and virtually unwrapping Herculaneum scroll volumes."
+  },
+  {
+    "id": "vesuvius-browser",
+    "title": "Segment Browser (vesuvius-browser)",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/jrudolph/vesuvius-browser",
+    "author": "Johannes Rudolph",
+    "license": "Unspecified",
+    "summary": "Web-based browser for inspecting layers and open-source ink-detection outputs across released scroll segments."
+  },
+  {
+    "id": "vesuvius-gui",
+    "title": "vesuvius-gui",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/jrudolph/vesuvius-gui",
+    "author": "Johannes Rudolph",
+    "license": "Unspecified",
+    "summary": "Single-binary desktop GUI for rendering scroll volumes and segments on the fly."
+  },
+  {
+    "id": "vesuvius-render",
+    "title": "vesuvius-render",
+    "category": "interactive-viewers-visualization",
+    "kind": "tool",
+    "url": "https://github.com/jrudolph/vesuvius-gui?tab=readme-ov-file#vesuvius-render",
+    "author": "Johannes Rudolph",
+    "license": "Unspecified",
+    "summary": "Self-contained CPU segment renderer streaming CT data on the fly from OBJ meshes."
+  },
+  {
+    "id": "khartes",
+    "title": "Khartes",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/KhartesViewer/khartes",
+    "author": "Chuck (KhartesViewer)",
+    "license": "Unspecified",
+    "summary": "Interactive viewer and manual mesh-creation tool with live preview of rendered papyrus segments."
+  },
+  {
+    "id": "vesuvius-blender",
+    "title": "vesuvius-blender",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/spelufo/vesuvius-blender",
+    "author": "Santiago Pelufo",
+    "license": "Unspecified",
+    "summary": "Blender tooling for exploring Herculaneum X-ray CT scans and meshes in 3D."
+  },
+  {
+    "id": "wj-wt-ftt",
+    "title": "wj-wt-ftt",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/tomhsiao1260/wj-wt-ftt",
+    "author": "Yao Hsiao & Dalufishe",
+    "license": "Unspecified",
+    "summary": "Interactive tool for viewing and annotating volumetric scroll CT data."
+  },
+  {
+    "id": "crackle-viewer",
+    "title": "Crackle Viewer",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/schillij95/Crackle-Viewer",
+    "author": "Julian Schilliger",
+    "license": "Unspecified",
+    "summary": "Viewer and annotation interface for browsing surface volumes of rendered segments."
+  },
+  {
+    "id": "vesuvius-compare",
+    "title": "vesuvius-compare",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/giorgioangel/vesuvius-compare/",
+    "author": "Giorgio Angelotti",
+    "license": "Unspecified",
+    "summary": "Visualization tool for comparing different point-cloud extraction methods on scroll CT data."
+  },
+  {
+    "id": "pipeline-visualize",
+    "title": "pipeline-visualize",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/tomhsiao1260/pipeline-visualize",
+    "author": "Yao Hsiao",
+    "license": "Unspecified",
+    "summary": "Interactive visualizer for the initial processing stages of the ThaumatoAnakalyptor pipeline."
+  },
+  {
+    "id": "vc-whiteboard-viewer",
+    "title": "Volume Viewer (vc-whiteboard demo-3)",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/tomhsiao1260/vc-whiteboard/tree/demo-3",
+    "author": "Yao Hsiao",
+    "license": "Unspecified",
+    "summary": "Segmentation-team volume viewer tracking already-annotated scroll segments."
+  },
+  {
+    "id": "vc-whiteboard-dev",
+    "title": "Vesuvius Challenge Whiteboard",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/tomhsiao1260/vc-whiteboard/tree/dev",
+    "author": "Yao Hsiao & Dalufishe",
+    "license": "Unspecified",
+    "summary": "Collaborative whiteboard web interface for reviewing volumetric scroll coverage."
+  },
+  {
+    "id": "neuroglancer-mini",
+    "title": "Neuroglancer Mini",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/tomhsiao1260/neuroglancer-mini",
+    "author": "Yao Hsiao",
+    "license": "Unspecified",
+    "summary": "Trimmed-down distribution of Neuroglancer adapted for exploring scroll CT data."
+  },
+  {
+    "id": "scroll-viewer",
+    "title": "Scroll Viewer",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/lukeboi/scroll-viewer",
+    "author": "Luke Farritor",
+    "license": "Unspecified",
+    "summary": "Fast, lightweight, extensible browser-based viewer for volumetric scroll data."
+  },
+  {
+    "id": "scroll-sleuth",
+    "title": "ScrollSleuth",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/Paul-G2/ScrollSleuth",
+    "author": "Paul Geiger",
+    "license": "Unspecified",
+    "summary": "Web application supporting visual ink searching across segment volumes with multiple display modes."
+  },
+  {
+    "id": "scroll-slab-viewer",
+    "title": "ScrollSlabViewer",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/Paul-G2/ScrollSlabViewer",
+    "author": "Paul Geiger",
+    "license": "Unspecified",
+    "summary": "3D slab viewer tailored to the Kaggle Vesuvius Challenge Surface Detection benchmark."
+  },
+  {
+    "id": "segment-viewer",
+    "title": "segment-viewer",
+    "category": "interactive-viewers-visualization",
+    "kind": "viewer",
+    "url": "https://github.com/tomhsiao1260/segment-viewer",
+    "author": "Yao Hsiao & Dalufishe",
+    "license": "Unspecified",
+    "summary": "Web viewer helping segmentation contributors inspect which segments have been processed."
+  },
+  {
+    "id": "volume-cartographer-educelab",
+    "title": "Volume Cartographer (EduceLab)",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/educelab/volume-cartographer",
+    "author": "EduceLab",
+    "license": "GPL-3.0",
+    "summary": "Original virtual unwrapping toolkit and graphical annotation interface created by EduceLab."
+  },
+  {
+    "id": "volume-cartographer-spacegaier",
+    "title": "Volume Cartographer (spacegaier Fork)",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/spacegaier/volume-cartographer",
+    "author": "Philip Allgaier",
+    "license": "GPL-3.0",
+    "summary": "Actively maintained community fork of Volume Cartographer widely used for scroll segmentation."
+  },
+  {
+    "id": "volume-cartographer-hendrikschilling",
+    "title": "VC with OME-Zarr & FASP Extensions",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/hendrikschilling/volume-cartographer",
+    "author": "Hendrik Schilling",
+    "license": "GPL-3.0",
+    "summary": "Volume Cartographer fork with OME-Zarr live slicing, tiled tifxyz rendering, patch-consensus tracing, and winding diffusion."
+  },
+  {
+    "id": "fasp-patch-consensus",
+    "title": "FASP — vc_grow_seg_from_segments & Winding Assignment",
+    "category": "segmentation-surface-tracing",
+    "kind": "report",
+    "url": "https://github.com/hendrikschilling/FASP?tab=readme-ov-file#vc_grow_seg_from_segments",
+    "author": "Hendrik Schilling",
+    "license": "Unspecified",
+    "summary": "Documentation of patch-consensus tracing (vc_grow_seg_from_segments), winding diffusion (vc_tifxyz_winding), and quadmesh fill."
+  },
+  {
+    "id": "thaumato-anakalyptor",
+    "title": "ThaumatoAnakalyptor",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/schillij95/ThaumatoAnakalyptor/tree/main",
+    "author": "Julian Schilliger",
+    "license": "Unspecified",
+    "summary": "Automatic segmentation pipeline combining gradient edge detectors and 3D point-cloud instance segmentation (2023 Grand Prize team)."
+  },
+  {
+    "id": "fast-segment-rendering",
+    "title": "Fast Segment Rendering (sheet_to_mesh.py)",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/schillij95/ThaumatoAnakalyptor/blob/main/ThaumatoAnakalyptor/sheet_to_mesh.py",
+    "author": "Julian Schilliger",
+    "license": "Unspecified",
+    "summary": "GPU-accelerated segment rendering utility exporting surface volumes in multiple formats."
+  },
+  {
+    "id": "cpu-segment-rendering",
+    "title": "CPU Segment Rendering Commit",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/schillij95/ThaumatoAnakalyptor/commit/bcd382a0ef59b2a8566ec62a474479ea9d1bb8c2",
+    "author": "Julian Schilliger & Giorgio Angelotti",
+    "license": "Unspecified",
+    "summary": "CPU fallback rendering implementation for ThaumatoAnakalyptor surface extraction."
+  },
+  {
+    "id": "volumetric-vesuvius-labelling",
+    "title": "Volumetric_Vesuvius_Labelling",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/JamesDarby345/Volumetric_Vesuvius_Labelling",
+    "author": "James Darby",
+    "license": "Unspecified",
+    "summary": "Custom napari tooling for manually annotating volumetric scroll masks used in 3D segmentation training."
+  },
+  {
+    "id": "vesuvius-autoseg-preprocess",
+    "title": "vesuvius_autoseg_preprocess",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/giorgioangel/vesuvius_autoseg_preprocess",
+    "author": "Giorgio Angelotti",
+    "license": "Unspecified",
+    "summary": "Collection of scripts for preprocessing CT scroll volumes prior to automated segmentation."
+  },
+  {
+    "id": "vesuvius-segment2voxel",
+    "title": "vesuvius-segment2voxel",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/giorgioangel/vesuvius-segment2voxel",
+    "author": "Giorgio Angelotti",
+    "license": "Unspecified",
+    "summary": "Utility generating 1-voxel-thick volumetric segment labels from OBJ surface meshes."
+  },
+  {
+    "id": "volumetric-instance-to-mesh",
+    "title": "Volumetric_Instance_to_Mesh",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/JamesDarby345/Volumetric_Instance_to_Mesh/tree/main",
+    "author": "James Darby",
+    "license": "Unspecified",
+    "summary": "Tools converting volumetric sheet instance labels into OBJ meshes."
+  },
+  {
+    "id": "hraun",
+    "title": "Hraun",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/SuperOptimizer/Hraun",
+    "author": "Forrest McDonald",
+    "license": "Unspecified",
+    "summary": "Collection of Python utilities for manipulating and processing volumetric scroll CT data."
+  },
+  {
+    "id": "march-2024-progress-submission",
+    "title": "Volumetric Segmentation Model with Labels",
+    "category": "segmentation-surface-tracing",
+    "kind": "model",
+    "url": "https://github.com/tspersonalgithub/march_2024_progress_submission",
+    "author": "Tim Skinner",
+    "license": "Unspecified",
+    "summary": "3D deep learning model separating papyrus sheets from air gaps with accompanying labels."
+  },
+  {
+    "id": "volume-annotate",
+    "title": "VolumeAnnotate",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/MosheLevy20/VolumeAnnotate",
+    "author": "Moshe Levy",
+    "license": "Unspecified",
+    "summary": "Partial Python reimplementation of Volume Cartographer for volume annotation workflows."
+  },
+  {
+    "id": "va-sheet-tracer",
+    "title": "VA-Sheet-Tracer",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/teeohem96/VA-Sheet-Tracer",
+    "author": "Trevor, Tom, Babak & Boaz",
+    "license": "Unspecified",
+    "summary": "Sheet-tracing companion plugin extending VolumeAnnotate."
+  },
+  {
+    "id": "quick-segment",
+    "title": "quick-segment",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/educelab/quick-segment",
+    "author": "EduceLab",
+    "license": "Unspecified",
+    "summary": "Tool projecting outward from annotated Scroll 1 air gaps to build the early Monster Segments."
+  },
+  {
+    "id": "scrollreading",
+    "title": "scrollreading",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/WillStevens/scrollreading",
+    "author": "Will Stevens",
+    "license": "Unspecified",
+    "summary": "Flood-fill experiments for extracting non-intersecting papyrus surfaces from CT volumes."
+  },
+  {
+    "id": "segmata",
+    "title": "segmata",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/sgoutteb/segmata",
+    "author": "Stephane Gouttebroze",
+    "license": "Unspecified",
+    "summary": "Surface refinement tool sharpening layer-32 rendering to improve segmentation accuracy."
+  },
+  {
+    "id": "lcparker-synthetic-pages",
+    "title": "synthetic-pages",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/lcparker/synthetic-pages",
+    "author": "lcparker",
+    "license": "Unspecified",
+    "summary": "Generator producing artificial 3D scroll volumes and instance labels for pretraining segmentation networks (corrected upstream URL)."
+  },
+  {
+    "id": "lcparker-mask3d",
+    "title": "Mask3D for Scroll Volumes",
+    "category": "segmentation-surface-tracing",
+    "kind": "model",
+    "url": "https://github.com/lcparker/Mask3D",
+    "author": "lcparker",
+    "license": "Unspecified",
+    "summary": "Mask3D instance segmentation architecture adapted for 3D papyrus scroll volumes (corrected upstream URL)."
+  },
+  {
+    "id": "lcparker-pretraining-advantage",
+    "title": "pretraining-advantage",
+    "category": "segmentation-surface-tracing",
+    "kind": "report",
+    "url": "https://github.com/lcparker/pretraining-advantage",
+    "author": "lcparker",
+    "license": "Unspecified",
+    "summary": "Study of synthetic pretraining effects for Mask3D on scroll data, with pretrained and finetuned weights."
+  },
+  {
+    "id": "scroll4-gabor-filters",
+    "title": "Gabor Filter for Surface Prediction (Kaggle)",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://www.kaggle.com/code/bluetriad/scroll4-gaborfilters/notebook?scriptVersionId=265957590",
+    "author": "Ayush Mishra",
+    "license": "Unspecified",
+    "summary": "Kaggle notebook exploring Gabor filter responses for papyrus surface prediction on Scroll 4."
+  },
+  {
+    "id": "scrollfiesta-public",
+    "title": "ScrollFiesta",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/Hob3rMallow/scrollfiesta_public",
+    "author": "HariSeldon & contributors",
+    "license": "Unspecified",
+    "summary": "Virtual meshing and unwrapping pipeline for Herculaneum papyri with parameterization and portable CubeCL GPU acceleration."
+  },
+  {
+    "id": "scrollfiesta-cuda-mls",
+    "title": "ScrollFiesta GPU-Accelerated MLS Benchmarks",
+    "category": "segmentation-surface-tracing",
+    "kind": "benchmark",
+    "url": "https://github.com/pscamillo/scrollfiesta_public/blob/cuda-mls/BENCHMARKS.md",
+    "author": "pscamillo",
+    "license": "Unspecified",
+    "summary": "Byte-identical OpenMP + CUDA FP32 MLS projection delivering roughly 6x throughput on ScrollFiesta."
+  },
+  {
+    "id": "scrollfiesta-mls-hip",
+    "title": "scrollfiesta-mls-hip",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/altommo/scrollfiesta-mls-hip",
+    "author": "Alan Thompson (altommo)",
+    "license": "Unspecified",
+    "summary": "Clean-room HIP/ROCm port of ScrollFiesta's MLS-midpoint kernel validated on AMD RX 9070 (gfx1201)."
+  },
+  {
+    "id": "scrollfiesta-mls-cubecl",
+    "title": "scrollfiesta-mls-cubecl",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/altommo/scrollfiesta-mls-cubecl",
+    "author": "Alan Thompson (altommo)",
+    "license": "Unspecified",
+    "summary": "Portable Rust/CubeCL MLS kernel targeting AMD, NVIDIA, and WGPU with weld-safety and strict parity checks."
+  },
+  {
+    "id": "villa-pr-997-augmentations",
+    "title": "Scroll-Specific GPU Training Augmentations (villa#997)",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/ScrollPrize/villa/pull/997",
+    "author": "pscamillo",
+    "license": "MIT",
+    "summary": "GPU-native Squeeze, Decohesion, Warp, Ring, and Streak CT distortion augmentations with ablation benchmarks."
+  },
+  {
+    "id": "winding-ruler",
+    "title": "winding-ruler",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/pscamillo/winding-ruler",
+    "author": "pscamillo",
+    "license": "Unspecified",
+    "summary": "Winding-pitch atlas across 36 scrolls plus qa_holescan for detecting silent z-slice loss in predict3d outputs."
+  },
+  {
+    "id": "vesuvius-automesh",
+    "title": "vesuvius-automesh",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/spencerdavis-tx/vesuvius-automesh",
+    "author": "spencerdavis-tx",
+    "license": "Unspecified",
+    "summary": "CPU-only, QC-gated automated surface harvesting pipeline producing 279 cm2 of checked Scroll 3 surface with failure records."
+  },
+  {
+    "id": "winding-sync",
+    "title": "winding-sync",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/abundantjoe/winding-sync",
+    "author": "Joseph Balmaceda",
+    "license": "Unspecified",
+    "summary": "Structure-tensor relative winding constraint generator reconciled globally via exact L1 integer synchronization LP."
+  },
+  {
+    "id": "spiral-fit-consumer-gpu",
+    "title": "spiral-fit-consumer-gpu",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/7jycwjmbfn-eng/spiral-fit-consumer-gpu",
+    "author": "Shuhan Yang",
+    "license": "Unspecified",
+    "summary": "Drop-in bitwise-identical sparse cache and linking replacements running the villa spiral fitter on 12 GB consumer GPUs."
+  },
+  {
+    "id": "herculex",
+    "title": "HerculeX",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/adambetka2/HerculeX",
+    "author": "Adam Betka",
+    "license": "MIT",
+    "summary": "3D papyrus sheet tracer (unroll-trace) and min-cut turn-number solver for virtual unrolling."
+  },
+  {
+    "id": "faster-herculex",
+    "title": "faster-herculex",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/mh0pe/faster-herculex",
+    "author": "mh0pe",
+    "license": "MIT / CC BY-NC 4.0 (samples)",
+    "summary": "1.7–2.3x faster byte-identical CPU sheet tracing and 6.0x faster incremental min-cut turn-number solver for HerculeX."
+  },
+  {
+    "id": "herculex-pr-21",
+    "title": "adambetka2/herculex#21 — Byte-Identical Fast CPU Tracing",
+    "category": "segmentation-surface-tracing",
+    "kind": "tool",
+    "url": "https://github.com/adambetka2/herculex/pull/21",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Upstream PR accelerating HerculeX CPU unroll-trace (1.7–2.3x) and incremental kept-flow turn cuts (10,883 SHA-256 verified files)."
+  },
+  {
+    "id": "vc-surface-models",
+    "title": "VC-Surface-Models",
+    "category": "segmentation-surface-tracing",
+    "kind": "model",
+    "url": "https://github.com/bruniss/VC-Surface-Models",
+    "author": "Sean Johnson",
+    "license": "Unspecified",
+    "summary": "Repository and write-up for community fiber and papyrus surface prediction models."
+  },
+  {
+    "id": "vesuvius-3d-datasets",
+    "title": "Vesuvius_3D_datasets",
+    "category": "segmentation-surface-tracing",
+    "kind": "material",
+    "url": "https://github.com/JamesDarby345/Vesuvius_3D_datasets",
+    "author": "James Darby",
+    "license": "Unspecified",
+    "summary": "Instance segmentation label assets prepared for 3D papyrus sheet training."
+  },
+  {
+    "id": "bruniss-p2-surface-predictions",
+    "title": "Scroll 1 & 3 Surface Predictions",
+    "category": "segmentation-surface-tracing",
+    "kind": "material",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/p2_submission/",
+    "author": "Sean Johnson",
+    "license": "CC BY-NC 4.0",
+    "summary": "Published volumetric papyrus surface prediction outputs for Scroll 1 and Scroll 3."
+  },
+  {
+    "id": "bruniss-s4-surface-predictions",
+    "title": "Scroll 4 Surface Predictions",
+    "category": "segmentation-surface-tracing",
+    "kind": "material",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/Fiber-and-Surface-Models/Predictions/s4/",
+    "author": "Sean Johnson",
+    "license": "CC BY-NC 4.0",
+    "summary": "Published volumetric papyrus surface predictions for Scroll 4."
+  },
+  {
+    "id": "s5-initial-trace",
+    "title": "Large Autosegmentation of Scroll 5",
+    "category": "segmentation-surface-tracing",
+    "kind": "material",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/p2_submission/s5_initial_trace/",
+    "author": "Hendrik Schilling & Sean Johnson",
+    "license": "CC BY-NC 4.0",
+    "summary": "Early unsupervised large-scale autosegmentation trace of Scroll 5 (contains layer switches; inspect readme)."
+  },
+  {
+    "id": "bruniss-large-segments",
+    "title": "Community Large Segments Archive",
+    "category": "segmentation-surface-tracing",
+    "kind": "material",
+    "url": "http://dl.ash2txt.org/bruniss-uploads/",
+    "author": "Sean Johnson",
+    "license": "CC BY-NC 4.0",
+    "summary": "Public archive of large community-traced scroll segments."
+  },
+  {
+    "id": "rescaled-fragments-791um",
+    "title": "Rescaled 7.91 um Fragment Surfaces and Labels",
+    "category": "segmentation-surface-tracing",
+    "kind": "material",
+    "url": "https://dl.ash2txt.org/community-uploads/jrudolph/rescaled-fragments/",
+    "author": "Johannes Rudolph",
+    "license": "CC BY-NC 4.0",
+    "summary": "Fragment surfaces and ink labels rescaled to 7.91 um voxel resolution to match scroll scans."
+  },
+  {
+    "id": "cut-and-rejoin",
+    "title": "cut-and-rejoin",
+    "category": "mesh-repair-cutting-flattening",
+    "kind": "tool",
+    "url": "https://github.com/mh0pe/cut-and-rejoin",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Two-trace layer-switch cutter and joiner producing larger tifxyz sheets, evaluated at equal area against ATLAS-30K."
+  },
+  {
+    "id": "windcheck",
+    "title": "windcheck",
+    "category": "mesh-repair-cutting-flattening",
+    "kind": "tool",
+    "url": "https://github.com/joe-carr-data/windcheck",
+    "author": "Josep Carreras",
+    "license": "Unspecified",
+    "summary": "Geometry-only self-intersection detector emitting transverse-clean tifxyz outputs and VC3D overlays."
+  },
+  {
+    "id": "mesh-merger",
+    "title": "Mesh Merging (mesh_merger.py)",
+    "category": "mesh-repair-cutting-flattening",
+    "kind": "tool",
+    "url": "https://github.com/schillij95/ThaumatoAnakalyptor/blob/main/ThaumatoAnakalyptor/mesh_merger.py",
+    "author": "Julian Schilliger",
+    "license": "Unspecified",
+    "summary": "Merges overlapping ThaumatoAnakalyptor segment meshes into a single continuous mesh."
+  },
+  {
+    "id": "mesh-merging-prototype",
+    "title": "2D Projection Mesh Merging Prototype",
+    "category": "mesh-repair-cutting-flattening",
+    "kind": "tool",
+    "url": "https://gist.github.com/giorgioangel/b4cc56a5514335a2947adb058af2982b",
+    "author": "Giorgio Angelotti",
+    "license": "Unspecified",
+    "summary": "Prototype merging overlapping segment meshes via 2D projection and planar retriangulation."
+  },
+  {
+    "id": "slim-uv",
+    "title": "Segment Flattening (slim_uv.py)",
+    "category": "mesh-repair-cutting-flattening",
+    "kind": "tool",
+    "url": "https://github.com/schillij95/ThaumatoAnakalyptor/blob/main/ThaumatoAnakalyptor/slim_uv.py",
+    "author": "Julian Schilliger & Giorgio Angelotti",
+    "license": "Unspecified",
+    "summary": "SLIM-based isometric-distortion-minimizing UV flattening integrated into ThaumatoAnakalyptor."
+  },
+  {
+    "id": "slim-flatboi",
+    "title": "slim-flatboi",
+    "category": "mesh-repair-cutting-flattening",
+    "kind": "tool",
+    "url": "https://github.com/giorgioangel/slim-flatboi",
+    "author": "Giorgio Angelotti",
+    "license": "Unspecified",
+    "summary": "Standalone SLIM flattening implementation minimizing isometric distortion for scroll segment meshes."
+  },
+  {
+    "id": "tifxyz-repair",
+    "title": "tifxyz-repair",
+    "category": "mesh-repair-cutting-flattening",
+    "kind": "tool",
+    "url": "https://github.com/Nieuwlaar/tifxyz-repair",
+    "author": "Nieuwlaar",
+    "license": "Unspecified",
+    "summary": "Validates and atomically repairs stale tifxyz bounding boxes matching VC3D loader semantics (companion to villa#1272/#1285)."
+  },
+  {
+    "id": "tifxyz-doctor",
+    "title": "TIFXYZ Doctor",
+    "category": "mesh-repair-cutting-flattening",
+    "kind": "tool",
+    "url": "https://github.com/aviad12g/tifxyz-doctor",
+    "author": "Aviad Cohen",
+    "license": "Unspecified",
+    "summary": "Deterministic QA and triage for TIFXYZ surface grids with sparse overlays, null controls, and overlap-isolated benchmarks."
+  },
+  {
+    "id": "vesuvius-unmerge",
+    "title": "vesuvius-unmerge (unmerge-cli)",
+    "category": "mesh-repair-cutting-flattening",
+    "kind": "tool",
+    "url": "https://github.com/Jinhojeong/vesuvius-unmerge",
+    "author": "Jinho Jeong",
+    "license": "Unspecified",
+    "summary": "Anisotropic random-walk splitter separating fused sheet instances from surrounding labels while refusing unsupported raw welds."
+  },
+  {
+    "id": "onesheet",
+    "title": "OneSheet",
+    "category": "mesh-repair-cutting-flattening",
+    "kind": "tool",
+    "url": "https://github.com/praysimanjuntak/onesheet",
+    "author": "Pray Apostel (praysimanjuntak)",
+    "license": "Unspecified",
+    "summary": "Trace-repair and sheet-joining tool for combining traced Herculaneum papyrus patches into continuous surfaces."
+  },
+  {
+    "id": "fiberjoin",
+    "title": "fiberjoin",
+    "category": "mesh-repair-cutting-flattening",
+    "kind": "tool",
+    "url": "https://github.com/rotem4997/fiberjoin",
+    "author": "Rotem Ashkenazi",
+    "license": "Unspecified",
+    "summary": "Fiber-guided sheet joining utility for linking traced papyrus segments."
+  },
+  {
+    "id": "sheetvote",
+    "title": "sheetvote",
+    "category": "mesh-repair-cutting-flattening",
+    "kind": "tool",
+    "url": "https://github.com/samvsnvsn/sheetvote",
+    "author": "samvsnvsn",
+    "license": "Unspecified",
+    "summary": "Consensus voting utility for reconciling overlapping traced papyrus sheets."
+  },
+  {
+    "id": "layerslip",
+    "title": "layerslip",
+    "category": "mesh-repair-cutting-flattening",
+    "kind": "tool",
+    "url": "https://github.com/cwklurks/layerslip",
+    "author": "cwklurks",
+    "license": "Unspecified",
+    "summary": "Layer-switch analysis and repair utility for traced Herculaneum papyrus surfaces."
+  },
+  {
+    "id": "villa-pr-3250",
+    "title": "ScrollPrize/villa#3250 — WSM Residue-Aware Phase Unwrapping & QA",
+    "category": "mesh-repair-cutting-flattening",
+    "kind": "tool",
+    "url": "https://github.com/ScrollPrize/villa/pull/3250",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Upstream PR adding Goldstein branch-cut residue-aware phase unwrapping and winding/UV geometry QA for WSM."
+  },
+  {
+    "id": "marks-between-scans",
+    "title": "marks-between-scans",
+    "category": "cross-scan-registration",
+    "kind": "tool",
+    "url": "https://github.com/mh0pe/marks-between-scans",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Local sub-voxel registration transferring traced tifxyz sheets to rebuilt vctomo-pag1000 scans (0.19 vox pooled p90 across 1,047 sites)."
+  },
+  {
+    "id": "harmos-vctomo-align",
+    "title": "HARMOS (vctomo-align)",
+    "category": "cross-scan-registration",
+    "kind": "tool",
+    "url": "https://github.com/AndreasHad04/vctomo-align",
+    "author": "Andreas Hadjinicolaou",
+    "license": "MIT",
+    "summary": "Parametric whole-volume registration transferring surfaces, labels, and points to rebuilt scans of 19 scrolls with helical view-phase models."
+  },
+  {
+    "id": "vesuvius-scroll-alignment",
+    "title": "VesuviusScrollAlignment",
+    "category": "cross-scan-registration",
+    "kind": "tool",
+    "url": "https://github.com/Paul-G2/VesuviusScrollAlignment",
+    "author": "Paul Geiger",
+    "license": "Unspecified",
+    "summary": "Scripts and report demonstrating image registration across scroll volumes scanned at different energies and resolutions."
+  },
+  {
+    "id": "villa-volume-registration",
+    "title": "ScrollPrize/villa Volume Registration",
+    "category": "cross-scan-registration",
+    "kind": "tool",
+    "url": "https://github.com/ScrollPrize/villa/tree/main/foundation/volume-registration",
+    "author": "Vesuvius Challenge",
+    "license": "MIT",
+    "summary": "Official volume-registration foundation module inside ScrollPrize/villa for aligning multi-scan CT reconstructions."
+  },
+  {
+    "id": "s2slabmap",
+    "title": "s2slabmap",
+    "category": "cross-scan-registration",
+    "kind": "tool",
+    "url": "https://github.com/OliverDaubney/s2slabmap",
+    "author": "Oliver Daubney",
+    "license": "Unspecified",
+    "summary": "Segment-to-segment label mapping utility transferring ink annotations between overlapping renderings."
+  },
+  {
+    "id": "reader-v5",
+    "title": "reader-v5",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/DomRusso2/reader-v5",
+    "author": "Domenico Russo",
+    "license": "MIT (code) / CC BY-NC 4.0 (weights)",
+    "summary": "Reader V5 3D/2D ensemble ink-detection network and CLI combining plain, refocused, and 2D branches."
+  },
+  {
+    "id": "reader-v5-pr-4",
+    "title": "DomRusso2/reader-v5#4 — Exact uint8 Histogram/LUT normalise()",
+    "category": "ink-detection-inference",
+    "kind": "tool",
+    "url": "https://github.com/DomRusso2/reader-v5/pull/4",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Upstream PR accelerating Reader V5 normalise() by 13.8–14.5x with bit-identical uint8 histogram and cv2.LUT execution."
+  },
+  {
+    "id": "fast-ink-maps",
+    "title": "fast-ink-maps",
+    "category": "ink-detection-inference",
+    "kind": "tool",
+    "url": "https://github.com/mh0pe/fast-ink-maps",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Blackwell B200/B300 CUDA Reader V5 + V3 ink-map renderer and on-card cutter (7.2–7.7x faster at 5 depths)."
+  },
+  {
+    "id": "inkrs",
+    "title": "inkrs",
+    "category": "ink-detection-inference",
+    "kind": "tool",
+    "url": "https://github.com/praveenperera/inkrs",
+    "author": "praveenperera",
+    "license": "Unspecified",
+    "summary": "Fast native Rust multi-GPU inference engine supporting Vesuvius Challenge Reader V3 ink-detection models."
+  },
+  {
+    "id": "sheetstream",
+    "title": "sheetstream",
+    "category": "ink-detection-inference",
+    "kind": "tool",
+    "url": "https://github.com/ricardokraft11/sheetstream",
+    "author": "Ricardo Macêdo",
+    "license": "Unspecified",
+    "summary": "Single-fetch Zarr block streamer reducing Reader V5 network transfers while preserving sampled layers byte-for-byte."
+  },
+  {
+    "id": "reader-v5-fast",
+    "title": "reader-v5-fast",
+    "category": "ink-detection-inference",
+    "kind": "tool",
+    "url": "https://github.com/Ammar-S-Malik/reader-v5-fast",
+    "author": "Ammar S. Malik",
+    "license": "Unspecified",
+    "summary": "Accelerated Reader V5 variant optimizing normalization and tile blending throughput."
+  },
+  {
+    "id": "3d-ink-detection",
+    "title": "3d-ink-detection",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/ryanchesler/3d-ink-detection",
+    "author": "Ryan Chesler",
+    "license": "Unspecified",
+    "summary": "Volumetric 3D ink-detection model operating directly on full scroll CT volumes without prior segmentation or flattening."
+  },
+  {
+    "id": "lsm-large-scroll-model",
+    "title": "LSM (Large Scroll Model)",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/ryanchesler/LSM/blob/main/README.md",
+    "author": "Ryan Chesler",
+    "license": "Unspecified",
+    "summary": "Self-supervised 3D UNet foundation model pretrained directly on volumetric scroll CT data."
+  },
+  {
+    "id": "uv-predictions-visualizer",
+    "title": "UV 3D Ink Predictions Visualizer",
+    "category": "ink-detection-inference",
+    "kind": "tool",
+    "url": "https://gist.github.com/giorgioangel/6ae26b126f364dda751a10be0b90b36d",
+    "author": "Giorgio Angelotti",
+    "license": "Unspecified",
+    "summary": "Script projecting volumetric 3D ink prediction Zarrs onto unwrapped segment UV coordinates."
+  },
+  {
+    "id": "inkalyzer",
+    "title": "Inkalyzer",
+    "category": "ink-detection-inference",
+    "kind": "tool",
+    "url": "https://github.com/younader/Inkalyzer",
+    "author": "Youssef Nader",
+    "license": "Unspecified",
+    "summary": "Explainability package for ink-detection networks supporting prediction inspection and volumetric label generation."
+  },
+  {
+    "id": "vesuvius-grandprize-winner",
+    "title": "Vesuvius-Grandprize-Winner",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/younader/Vesuvius-Grandprize-Winner",
+    "author": "Youssef Nader, Luke Farritor & Julian Schilliger",
+    "license": "Unspecified",
+    "summary": "2023 Vesuvius Challenge Grand Prize winning ink-detection architecture and training code."
+  },
+  {
+    "id": "scrollmae",
+    "title": "ScrollMAE",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/jgcarrasco/ScrollMAE",
+    "author": "Jorge García",
+    "license": "Unspecified",
+    "summary": "Masked-autoencoder pretraining and finetuning pipeline for 3D ResNet ink detection on unlabeled scroll data."
+  },
+  {
+    "id": "dino-ink-detection",
+    "title": "dino-ink-detection",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/jgcarrasco/dino-ink-detection",
+    "author": "Jorge García",
+    "license": "Unspecified",
+    "summary": "Unsupervised DINO experiments for label-free ink feature discovery in Herculaneum surface volumes."
+  },
+  {
+    "id": "vesuvius-autoresearch",
+    "title": "vesuvius-autoresearch",
+    "category": "ink-detection-inference",
+    "kind": "tool",
+    "url": "https://github.com/mojomast/vesuvius-autoresearch",
+    "author": "mojomast",
+    "license": "Unspecified",
+    "summary": "Autonomous evidence-gated experiment harness for ink-detection research with metric contracts and promotion checks."
+  },
+  {
+    "id": "vesuvius-gp-plus",
+    "title": "Vesuvius-Grandprize-Winner-Plus",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/jaredlandau/Vesuvius-Grandprize-Winner-Plus",
+    "author": "Jared Landau",
+    "license": "Unspecified",
+    "summary": "Extended version of the 2023 Grand Prize ink-detection script adding usability and experimentation features."
+  },
+  {
+    "id": "gp-runner-up-sqmah",
+    "title": "Grand Prize 2023 Runner-Up (SQMah)",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/SQMah/Vesuvius-Grand-Prize-Submission/",
+    "author": "SQ Mah",
+    "license": "Unspecified",
+    "summary": "December 2023 Grand Prize runner-up ink-detection submission repository."
+  },
+  {
+    "id": "gp-runner-up-schlessinger",
+    "title": "Grand Prize 2023 Runner-Up (Schlessinger & Sherafati)",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/lschlessinger1/vesuvius-grand-prize-submission",
+    "author": "Lou Schlessinger & Arefeh Sherafati",
+    "license": "Unspecified",
+    "summary": "December 2023 Grand Prize runner-up ink-detection pipeline."
+  },
+  {
+    "id": "gp-runner-up-erdpx",
+    "title": "Grand Prize 2023 Runner-Up (Dal Prá et al.)",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/erdpx/vesuvius-grand-prize",
+    "author": "Elian Rafael Dal Prá, Sean Johnson et al.",
+    "license": "Unspecified",
+    "summary": "December 2023 Grand Prize runner-up ink-detection submission."
+  },
+  {
+    "id": "vesuvius-kintsugi",
+    "title": "vesuvius-kintsugi",
+    "category": "ink-detection-inference",
+    "kind": "tool",
+    "url": "https://github.com/giorgioangel/vesuvius-kintsugi",
+    "author": "Giorgio Angelotti",
+    "license": "Unspecified",
+    "summary": "Floodfill surface-volume labeling utility for rendered papyrus segments."
+  },
+  {
+    "id": "scroll-first-letters",
+    "title": "scroll-first-letters",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/lukeboi/scroll-first-letters",
+    "author": "Luke Farritor",
+    "license": "Unspecified",
+    "summary": "Winning October 2023 First Letters Prize ink-detection model."
+  },
+  {
+    "id": "vesuvius-first-letters",
+    "title": "Vesuvius-First-Letters",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/younader/Vesuvius-First-Letters",
+    "author": "Youssef Nader",
+    "license": "Unspecified",
+    "summary": "October 2023 First Letters Prize runner-up ink-detection model noted for sharp letter clarity."
+  },
+  {
+    "id": "scroll-fourth-second",
+    "title": "scroll-fourth-second",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/lukeboi/scroll-fourth-second/blob/master/README.md",
+    "author": "Luke Farritor",
+    "license": "Unspecified",
+    "summary": "Finetuning of the fourth-place Kaggle fragment model onto rolled scroll surface volumes."
+  },
+  {
+    "id": "vesuvius-pretraining",
+    "title": "VesuviusPretraining",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/younader/VesuviusPretraining",
+    "author": "Youssef Nader",
+    "license": "Unspecified",
+    "summary": "Scroll-pretraining and fragment-finetuning recipe leading to the First Letters Prize."
+  },
+  {
+    "id": "dinov2-vesuvius",
+    "title": "dinov2-vesuvius",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/SergeyPnev/dinov2-vesuvius",
+    "author": "Sergei Pnev",
+    "license": "Unspecified",
+    "summary": "Self-supervised DINOv2 models pretrained on Scrolls 1–5 with accompanying ink predictions."
+  },
+  {
+    "id": "ink-id",
+    "title": "ink-id",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://github.com/educelab/ink-id",
+    "author": "Stephen Parsons (EduceLab)",
+    "license": "Unspecified",
+    "summary": "EduceLab's foundational fragment ink-detection codebase for X-ray CT papyri."
+  },
+  {
+    "id": "kaggle-25d-baseline",
+    "title": "2.5D Fragment Ink Detection Baseline (Kaggle)",
+    "category": "ink-detection-inference",
+    "kind": "model",
+    "url": "https://www.kaggle.com/code/tanakar/2-5d-segmentaion-baseline-inference",
+    "author": "Ryosuke Tanaka",
+    "license": "Apache-2.0",
+    "summary": "Widely adopted 2.5D segmentation baseline inference notebook for fragment ink detection."
+  },
+  {
+    "id": "vesuvius-ink-generator",
+    "title": "VesuviusInkGenerator",
+    "category": "ink-detection-inference",
+    "kind": "tool",
+    "url": "https://github.com/StewartSethA/VesuviusInkGenerator",
+    "author": "Seth Stewart",
+    "license": "Unspecified",
+    "summary": "Gradient-ascent generator synthesizing ink-volume patch exemplars from trained detectors."
+  },
+  {
+    "id": "ink-seer",
+    "title": "ink-seer",
+    "category": "ink-detection-inference",
+    "kind": "tool",
+    "url": "https://github.com/StewartSethA/ink-seer",
+    "author": "Seth Stewart",
+    "license": "Unspecified",
+    "summary": "t-SNE feature-vector clustering and visualization toolkit separating ink from non-ink features."
+  },
+  {
+    "id": "herculaneum-scroll-labels",
+    "title": "Scroll 5 Early Ink Labels",
+    "category": "ink-detection-inference",
+    "kind": "material",
+    "url": "https://github.com/Bodillium/Herculaneum-Scroll-Labels",
+    "author": "Nicola Bodill",
+    "license": "Unspecified",
+    "summary": "Early community-contributed ink label masks for Scroll 5."
+  },
+  {
+    "id": "bruniss-3d-ink",
+    "title": "Volumetric 3D Ink Predictions (Scrolls 1–4)",
+    "category": "ink-detection-inference",
+    "kind": "material",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/3d%20Ink%20/",
+    "author": "Sean Johnson",
+    "license": "CC BY-NC 4.0",
+    "summary": "Public volumetric 3D ink-detection outputs across Scrolls 1 through 4."
+  },
+  {
+    "id": "ryan-3d-ink-predictions",
+    "title": "3D Ink Predictions Zarr Archive",
+    "category": "ink-detection-inference",
+    "kind": "material",
+    "url": "https://dl.ash2txt.org/community-uploads/ryan/",
+    "author": "Ryan Chesler",
+    "license": "CC BY-NC 4.0",
+    "summary": "Full-scroll 3D volumetric ink-detection predictions stored in Zarr format."
+  },
+  {
+    "id": "youssef-scroll4-predictions",
+    "title": "Scroll 4 Grand Prize Model Predictions",
+    "category": "ink-detection-inference",
+    "kind": "material",
+    "url": "https://dl.ash2txt.org/community-uploads/luke/youssef_uploads/scroll_4/",
+    "author": "Youssef Nader",
+    "license": "CC BY-NC 4.0",
+    "summary": "Published Scroll 4 inference outputs from the 2023 Grand Prize model."
+  },
+  {
+    "id": "bruniss-crackle-labels",
+    "title": "Crackle Labels on Scroll 1",
+    "category": "ink-detection-inference",
+    "kind": "material",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/",
+    "author": "Sean Johnson",
+    "license": "CC BY-NC 4.0",
+    "summary": "Public community upload archive including Scroll 1 crackle labels."
+  },
+  {
+    "id": "hf-mh0pe-b2-reader",
+    "title": "mh0pe/vesuvius-b2-greek-letter-reader",
+    "category": "huggingface-models-datasets",
+    "kind": "model",
+    "url": "https://huggingface.co/mh0pe/vesuvius-b2-greek-letter-reader",
+    "author": "mh0pe",
+    "license": "CC BY-NC 4.0",
+    "summary": "Frozen 4-fold Greek letter recognition model (24 letters + blank, 4.82M params/checkpoint, ONNX/Safetensors)."
+  },
+  {
+    "id": "hf-mh0pe-b2-paired",
+    "title": "mh0pe/vesuvius-b2-greek-letter-reader-paired",
+    "category": "huggingface-models-datasets",
+    "kind": "model",
+    "url": "https://huggingface.co/mh0pe/vesuvius-b2-greek-letter-reader-paired",
+    "author": "mh0pe",
+    "license": "CC BY-NC 4.0",
+    "summary": "Paired and single-view research adapters on frozen B2 features for damaged Greek letter crops."
+  },
+  {
+    "id": "hf-mh0pe-b2-finetuned",
+    "title": "mh0pe/vesuvius-b2-greek-letter-reader-finetuned",
+    "category": "huggingface-models-datasets",
+    "kind": "model",
+    "url": "https://huggingface.co/mh0pe/vesuvius-b2-greek-letter-reader-finetuned",
+    "author": "mh0pe",
+    "license": "CC BY-NC 4.0",
+    "summary": "B2 finetuned on 2,575 rolled-scroll letters and blank papyrus (blank false positives 62% -> 2%; left-out scroll accuracy 81% -> 89%)."
+  },
+  {
+    "id": "hf-mh0pe-atlas-30k-crosswalk",
+    "title": "mh0pe/vesuvius-atlas-30k-crosswalk",
+    "category": "huggingface-models-datasets",
+    "kind": "dataset",
+    "url": "https://huggingface.co/datasets/mh0pe/vesuvius-atlas-30k-crosswalk",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Crosswalk table linking Qualzz20's ATLAS-30K layouts to 29,359 public prediction canvases across 36 specimens."
+  },
+  {
+    "id": "hf-mh0pe-megasheet-geometry",
+    "title": "mh0pe/vesuvius-megasheet-geometry",
+    "category": "huggingface-models-datasets",
+    "kind": "dataset",
+    "url": "https://huggingface.co/datasets/mh0pe/vesuvius-megasheet-geometry",
+    "author": "mh0pe",
+    "license": "CC BY-NC 4.0",
+    "summary": "Geometry-only flattened papyrus surface atlas across 23 Herculaneum specimens (38 archives, 3D mappings and support masks)."
+  },
+  {
+    "id": "hf-qualzz20-atlas-30k",
+    "title": "Qualzz20/ATLAS-30K",
+    "category": "huggingface-models-datasets",
+    "kind": "dataset",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K",
+    "author": "Qualzz20",
+    "license": "MIT",
+    "summary": "Independently traced papyrus surface-patch reference dataset used for equal-area cut-and-rejoin and turn-number evaluation."
+  },
+  {
+    "id": "hf-qualzz20-atlas-15k",
+    "title": "Qualzz20/ATLAS-15k",
+    "category": "huggingface-models-datasets",
+    "kind": "dataset",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-15k",
+    "author": "Qualzz20",
+    "license": "MIT",
+    "summary": "Earlier 15k-patch release of the ATLAS Herculaneum papyrus surface dataset."
+  },
+  {
+    "id": "hf-broekzak-herculex-sheets",
+    "title": "broekzak/herculex_sheets",
+    "category": "huggingface-models-datasets",
+    "kind": "dataset",
+    "url": "https://huggingface.co/datasets/broekzak/herculex_sheets",
+    "author": "broekzak",
+    "license": "CC BY-NC 4.0",
+    "summary": "Public whole-scroll HerculeX m7 sheet traces providing uncut baseline comparisons."
+  },
+  {
+    "id": "hf-rossaat-traced-sheets",
+    "title": "ROSSAAT/herculaneum-traced-sheets",
+    "category": "huggingface-models-datasets",
+    "kind": "dataset",
+    "url": "https://huggingface.co/datasets/ROSSAAT/herculaneum-traced-sheets",
+    "author": "ROSSAAT",
+    "license": "CC BY-NC 4.0",
+    "summary": "Public dataset of traced papyrus sheets spanning 26 Herculaneum scrolls."
+  },
+  {
+    "id": "hf-domenicor046-reader-v2-labels",
+    "title": "domenicor046/reader-v2-labels",
+    "category": "huggingface-models-datasets",
+    "kind": "dataset",
+    "url": "https://huggingface.co/datasets/domenicor046/reader-v2-labels",
+    "author": "Domenico Russo",
+    "license": "CC BY-NC 4.0",
+    "summary": "Training and evaluation ink labels published alongside the Reader family of ink-detection models."
+  },
+  {
+    "id": "hf-dreamskid-herculabels",
+    "title": "Dreamskid/herculabels",
+    "category": "huggingface-models-datasets",
+    "kind": "dataset",
+    "url": "https://huggingface.co/datasets/Dreamskid/herculabels",
+    "author": "Dreamskid",
+    "license": "CC BY-NC 4.0",
+    "summary": "Community-curated Herculaneum label dataset (version 2026.12.27.1)."
+  },
+  {
+    "id": "hf-scrollprize-hecate",
+    "title": "scrollprize/hecate",
+    "category": "huggingface-models-datasets",
+    "kind": "model",
+    "url": "https://huggingface.co/scrollprize/hecate",
+    "author": "Vesuvius Challenge",
+    "license": "CC BY-NC 4.0",
+    "summary": "Official Vesuvius Challenge model card hosted on Hugging Face."
+  },
+  {
+    "id": "hf-scrollprize-ink-9um",
+    "title": "scrollprize/ink_9um",
+    "category": "huggingface-models-datasets",
+    "kind": "model",
+    "url": "https://huggingface.co/scrollprize/ink_9um",
+    "author": "Vesuvius Challenge",
+    "license": "CC BY-NC 4.0",
+    "summary": "Official compact 9 um ink-detection model pair released by Vesuvius Challenge."
+  },
+  {
+    "id": "hf-ruiconte-argus-v3",
+    "title": "ruiconte/argus-v3",
+    "category": "huggingface-models-datasets",
+    "kind": "model",
+    "url": "https://huggingface.co/ruiconte/argus-v3",
+    "author": "ruiconte",
+    "license": "CC BY-NC 4.0",
+    "summary": "Public Argus V3 ink-detection model weights published on Hugging Face."
+  },
+  {
+    "id": "hf-rds777-reader-v5-layer-order",
+    "title": "RDS777/reader-v5-layer-order",
+    "category": "huggingface-models-datasets",
+    "kind": "model",
+    "url": "https://huggingface.co/RDS777/reader-v5-layer-order",
+    "author": "RDS777",
+    "license": "CC BY-NC 4.0",
+    "summary": "Layer-order variant and artifacts related to Reader V5 surface orientation experiments."
+  },
+  {
+    "id": "vesuvius-hunt-skill",
+    "title": "vesuvius-hunt-skill",
+    "category": "papyrology-fusion-controls",
+    "kind": "tool",
+    "url": "https://github.com/mh0pe/vesuvius-hunt-skill",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Agent skill for reviewing Herculaneum ink maps, log-odds evidence fusion, layered 3D export, and Greek hypotheses against controls."
+  },
+  {
+    "id": "khj1222-validation-harness",
+    "title": "Ink Detection Validation Harness",
+    "category": "papyrology-fusion-controls",
+    "kind": "benchmark",
+    "url": "https://github.com/khj1222/vesuvius-challenge",
+    "author": "khj1222",
+    "license": "Unspecified",
+    "summary": "Whole-region holdout validation mask generator, DRD/pseudo-F-measure scoring, checkpoint sweeps, and k-fold harness."
+  },
+  {
+    "id": "pherc1218-topological-repair",
+    "title": "pherc1218-topological-repair (Kaggle Dataset)",
+    "category": "papyrology-fusion-controls",
+    "kind": "dataset",
+    "url": "https://www.kaggle.com/datasets/jhjeong0815/pherc1218-topological-repair",
+    "author": "Jinho Jeong",
+    "license": "Unspecified",
+    "summary": "Three-tier dataset documenting 54,377 repaired sheet-fusion sites in published PHerc1218 instance labels."
+  },
+  {
+    "id": "vesuvius-sheet-tools",
+    "title": "vesuvius-sheet-tools",
+    "category": "papyrology-fusion-controls",
+    "kind": "tool",
+    "url": "https://github.com/IyanDopico/vesuvius-sheet-tools",
+    "author": "Iyan Dopico",
+    "license": "Unspecified",
+    "summary": "Intensity-based sheet splitter and matched spatial-control cross-check companion to pherc1218-topological-repair."
+  },
+  {
+    "id": "vesuvius-repro",
+    "title": "vesuvius-repro",
+    "category": "formal-verification-reproducibility",
+    "kind": "benchmark",
+    "url": "https://github.com/TAUIL-Abd-Elilah/vesuvius-repro",
+    "author": "TAUIL Abd Elilah",
+    "license": "Unspecified",
+    "summary": "Regional reproducibility spot-checks across 41 m7 artifacts on 36 scrolls verifying TTA provenance and Dice agreement."
+  },
+  {
+    "id": "vesuvius-phantom-audit",
+    "title": "vesuvius-phantom-audit",
+    "category": "formal-verification-reproducibility",
+    "kind": "benchmark",
+    "url": "https://github.com/Schurkai/vesuvius-phantom-audit",
+    "author": "Schurkai",
+    "license": "Unspecified",
+    "summary": "Chunk-listing phantom contamination audit across 36 published m7 surface predictions with voxel-exact cleanup tool."
+  },
+  {
+    "id": "herculaneum-scroll-tools",
+    "title": "Herculaneum Scroll Tools",
+    "category": "formal-verification-reproducibility",
+    "kind": "tool",
+    "url": "https://github.com/axiosdevs/herculaneum-scroll-tools",
+    "author": "axiosdevs",
+    "license": "Unspecified",
+    "summary": "CT-consistency QA (audit_ct_support) measuring phantom fractions across 36 samples, plus registration and dual-energy rendering."
+  },
+  {
+    "id": "spiralcheck",
+    "title": "spiralcheck",
+    "category": "formal-verification-reproducibility",
+    "kind": "benchmark",
+    "url": "https://github.com/Nicodol/spiralcheck",
+    "author": "Nicolas Dolegieviez",
+    "license": "Unspecified",
+    "summary": "CPU-only held-out spiral-fit evaluator quantifying spatial leakage, winding-order checks, and synthetic planted-defect demos."
+  },
+  {
+    "id": "vesuvius-surface-geometry-diagnostic",
+    "title": "vesuvius-surface-geometry-diagnostic",
+    "category": "formal-verification-reproducibility",
+    "kind": "benchmark",
+    "url": "https://github.com/Jinhojeong/vesuvius-surface-geometry-diagnostic",
+    "author": "Jinho Jeong",
+    "license": "Unspecified",
+    "summary": "Geometry-stratified failure diagnostic in compressed regions with a 200-patch pool and topometrics oracle analysis."
+  },
+  {
+    "id": "pytorch-xla-pr-9779",
+    "title": "pytorch/xla#9779 — Propagate mat_mul_precision() to Transposed/Backward Convs",
+    "category": "formal-verification-reproducibility",
+    "kind": "proof",
+    "url": "https://github.com/pytorch/xla/pull/9779",
+    "author": "mh0pe",
+    "license": "BSD-3-Clause",
+    "summary": "Upstream compiler fix stopping silent precision loss in Cloud TPU transposed and backward convolutions."
+  },
+  {
+    "id": "vesuvius-worklog",
+    "title": "vesuvius-worklog",
+    "category": "formal-verification-reproducibility",
+    "kind": "proof",
+    "url": "https://github.com/mh0pe/vesuvius-worklog",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Rolling 3-month public changelog, owned asset catalog, 18 research preprints, formal proof receipts, and benchmark CSVs."
+  },
+  {
+    "id": "equivalence-proofs-summary",
+    "title": "Formal Equivalence Proof Receipts (Lean 4.37.1, 7/7 Suites)",
+    "category": "formal-verification-reproducibility",
+    "kind": "proof",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/data/equivalence_proofs_summary.json",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Machine-readable proof summary covering TurboLean, PastaLean, ClangIR, and zword formal equivalence suites."
+  },
+  {
+    "id": "awesome-project-vesuvius",
+    "title": "awesome-project-vesuvius",
+    "category": "formal-verification-reproducibility",
+    "kind": "portal",
+    "url": "https://github.com/mh0pe/awesome-project-vesuvius",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Machine-validated JSON catalog and curated Awesome list covering the open-source Vesuvius Challenge ecosystem."
+  },
+  {
+    "id": "arxiv-educelab-scrolls",
+    "title": "EduceLab-Scrolls: Verifiable Recovery of Text from Herculaneum Papyri Using X-ray CT",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2304.02084",
+    "author": "Stephen Parsons, C. Seth Parker, Christy Chapman, Mami Hayashida & W. Brent Seales",
+    "license": "arXiv",
+    "summary": "Foundational 2023 EduceLab paper introducing the Herculaneum scroll dataset and verifiable text-recovery methodology."
+  },
+  {
+    "id": "report-thaumato-anakalyptor",
+    "title": "ThaumatoAnakalyptor Technical Report and Roadmap",
+    "category": "papers-preprints-reports",
+    "kind": "report",
+    "url": "https://github.com/schillij95/ThaumatoAnakalyptor/blob/main/documentation/ThaumatoAnakalyptor___Technical_Report_and_Roadmap.pdf",
+    "author": "Julian Schilliger",
+    "license": "Unspecified",
+    "summary": "Technical report detailing the ThaumatoAnakalyptor automatic segmentation pipeline and roadmap."
+  },
+  {
+    "id": "report-scroll-equalizer",
+    "title": "Physical Equalization of Scrolls' Brightness (Scroll_Equalizer)",
+    "category": "papers-preprints-reports",
+    "kind": "report",
+    "url": "https://github.com/giorgioangel/vesuvius_autoseg_preprocess/blob/main/equalize/Scroll_Equalizer.pdf",
+    "author": "Giorgio Angelotti",
+    "license": "Unspecified",
+    "summary": "Technical note on physics-informed brightness equalization for Herculaneum CT scroll volumes."
+  },
+  {
+    "id": "dissertation-hard-hearted-scrolls",
+    "title": "Hard-Hearted Scrolls (PhD Dissertation)",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://uknowledge.uky.edu/cs_etds/138/",
+    "author": "Stephen Parsons",
+    "license": "All rights reserved (ETD)",
+    "summary": "University of Kentucky PhD dissertation establishing volumetric CT ink detection and virtual unwrapping foundations."
+  },
+  {
+    "id": "report-kaggle-top-model-analysis",
+    "title": "Kaggle Challenge Top Ink Detection Model Analysis",
+    "category": "papers-preprints-reports",
+    "kind": "report",
+    "url": "https://github.com/ainatersol/Vesuvius-InkDetection/blob/main/additional_findings.md",
+    "author": "Ryan Chesler",
+    "license": "Unspecified",
+    "summary": "Ablation and error analysis following up on the top Kaggle fragment ink-detection solutions."
+  },
+  {
+    "id": "report-overthinking-resolution",
+    "title": "Ink Detection Model Resolution Analysis",
+    "category": "papers-preprints-reports",
+    "kind": "report",
+    "url": "https://github.com/MIC-DKFZ/OverthINKingSegmenter/blob/master/vesuvius_followup_writeup.pdf",
+    "author": "Yannick Kirchhoff, Maximilian Rokuss & Benjamin Hamm",
+    "license": "Unspecified",
+    "summary": "Follow-up study examining spatial resolution effects in fragment ink-detection networks."
+  },
+  {
+    "id": "report-fiber-segments-gist",
+    "title": "Creating Segments from Intersecting Horizontal and Vertical Fibers",
+    "category": "papers-preprints-reports",
+    "kind": "report",
+    "url": "https://gist.github.com/jrudolph/3e0ebbd6e731f794733c236a86ff39fb",
+    "author": "Johannes Rudolph",
+    "license": "Unspecified",
+    "summary": "Technical note on reconstructing papyrus sheets from orthogonal fiber intersections."
+  },
+  {
+    "id": "report-intro-ink-detection",
+    "title": "Introduction to Ink Detection (Medium)",
+    "category": "papers-preprints-reports",
+    "kind": "report",
+    "url": "https://medium.com/@jaredlandau/vesuvius-challenge-ink-detection-part-1-introduction-1cb125a56b21",
+    "author": "Jared Landau",
+    "license": "All rights reserved",
+    "summary": "Accessible introductory guide to neural ink detection in Herculaneum papyrus surface volumes."
+  },
+  {
+    "id": "report-first-ink-scroll1",
+    "title": "First Ink on Scroll 1",
+    "category": "papers-preprints-reports",
+    "kind": "report",
+    "url": "https://caseyhandmer.wordpress.com/2023/08/05/reading-ancient-scrolls/",
+    "author": "Casey Handmer",
+    "license": "All rights reserved",
+    "summary": "Historical 2023 blog report documenting early visual crackle and ink-detection discoveries on Scroll 1."
+  },
+  {
+    "id": "material-campfire-scrolls",
+    "title": "CT Scanning Campfire Scrolls",
+    "category": "papers-preprints-reports",
+    "kind": "material",
+    "url": "https://dl.ash2txt.org/community-uploads/waynewaynehello/",
+    "author": "Ahron Wayne",
+    "license": "CC BY-NC 4.0",
+    "summary": "DIY replicated carbonized papyrus phantom scans acquired with a personal CT scanner."
+  },
+  {
+    "id": "preprint-00-set-aside",
+    "title": "Preprint 00 — Reassessment of 1,109 methods set aside in a program for virtual unrolling and ink detection",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/00-reassessment-of-methods-set-aside.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Audits 1,109 historical dismissals (946 cleared reported; only 97/540 tested failures carry strong negative evidence)."
+  },
+  {
+    "id": "preprint-01-cut-and-rejoin",
+    "title": "Preprint 01 — Sheet-switch frequency and surface size after cutting and rejoining traces of carbonized papyrus",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/01-sheet-switch-frequency-and-surface-size-cut-and-rejoin.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Four-arm equal-area cut-and-rejoin evaluation across PHerc. 1299, 1451, 1545, and 332."
+  },
+  {
+    "id": "preprint-02-negative-controls",
+    "title": "Preprint 02 — Negative controls for cross-resolution confirmation of ink in Herculaneum papyrus scans",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/02-negative-controls-cross-resolution-ink.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Quantifies false confirmation when re-checking coarse ink candidates on sharper scans against blank-back controls."
+  },
+  {
+    "id": "preprint-04-stroke-transfer",
+    "title": "Preprint 04 — Transfer of simulated-stroke and photograph-supervised ink detectors to opened Herculaneum papyri",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/04-simulated-stroke-and-photo-supervision-transfer.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "24 matched fits comparing simulated-stroke vs. photograph-supervised ink detectors on opened papyri."
+  },
+  {
+    "id": "preprint-05-correlated-turns",
+    "title": "Preprint 05 — Correlated turn-number errors in repeated tracing of carbonized papyrus",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/05-correlated-turn-number-errors-in-repeated-tracing.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Measures repeated identical wrong turn assignments on 3,522 hand-labelled PHerc. 332 points."
+  },
+  {
+    "id": "preprint-06-written-face",
+    "title": "Preprint 06 — Identifying the written face of Herculaneum papyrus from fibre orientation and air gaps in computed tomography",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/06-identifying-written-face-from-ct-fibres-and-gaps.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Label-free recto/verso orientation from raw CT fiber direction and air gaps across 200 pieces."
+  },
+  {
+    "id": "preprint-07-executable-protocols",
+    "title": "Preprint 07 — Executable research protocols and fault detection in scientific software written by artificial intelligence agents",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/07-executable-research-protocols-and-fault-detection.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Measures protocol computability (171/415 rules) and complementary fault detection across 36 matched code changes."
+  },
+  {
+    "id": "preprint-08-retrace-repeatability",
+    "title": "Preprint 08 — Repeatability of candidate letter identifications after retracing Herculaneum papyrus in the same scan",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/08-repeatability-of-letter-identifications-after-retracing.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Tests letter repeatability after same-scan retracing across 22 scrolls vs. controlled reference recuts."
+  },
+  {
+    "id": "preprint-09-mirror-asymmetry",
+    "title": "Preprint 09 — A mirror-asymmetry test for writing on ink maps of Herculaneum papyri",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/09-mirror-asymmetry-test-for-writing-on-ink-maps.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Evaluates asymmetric Greek capital preference across 115 sharp maps from 5 Herculaneum scrolls."
+  },
+  {
+    "id": "preprint-11-ink-vs-fibre",
+    "title": "Preprint 11 — Physical signs and blank-face controls for distinguishing ink from fibre in Herculaneum papyri",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/11-physical-signs-and-blank-face-controls-ink-vs-fibre.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Evaluates surface roughness, sub-layer brightness, and back-face calibration against blank controls."
+  },
+  {
+    "id": "preprint-13-numerical-repro",
+    "title": "Preprint 13 — Numerical reproducibility of papyrus ink maps across arithmetic formats, tile grids and accelerators",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/13-numerical-reproducibility-of-papyrus-ink-maps.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Quantifies tile-grid flips vs. FP16/FP32-sum drift and demonstrates exact T4-to-TPU v5e-1 SHA-256 parity."
+  },
+  {
+    "id": "preprint-14-turn-ties",
+    "title": "Preprint 14 — Non-uniqueness and near-optimality in exact turn assignments for papyrus surface patches",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/14-non-uniqueness-in-exact-turn-assignments.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Quantifies exact objective-value ties in HerculeX turn-assignment graphs with min-cost flow certificates."
+  },
+  {
+    "id": "preprint-16-blinded-vlm",
+    "title": "Preprint 16 — Repeatability of blinded vision-model judgments of papyrus sheet continuity in computed tomography",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/16-repeatability-of-blinded-vision-model-sheet-continuity.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Benchmarks planted-switch recall vs. real-trace repeatability for blinded readers and open VLMs."
+  },
+  {
+    "id": "preprint-18-surface-score",
+    "title": "Preprint 18 — When the published Vesuvius surface-scoring formula rewards merged sheets in synthetic masks",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/18-when-vesuvius-surface-score-rewards-merged-sheets.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Maps 132 synthetic recall/noise/merge cells showing regimes where composite surface scoring rewards merges."
+  },
+  {
+    "id": "preprint-19-surface-area-census",
+    "title": "Preprint 19 — Estimating one-sided papyrus surface area in 34 Herculaneum scans and evaluating denominators for mapping coverage",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/19-papyrus-surface-area-census-34-scans.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Estimates ~311,500 cm2 one-sided papyrus surface area across 34 Herculaneum CT scans."
+  },
+  {
+    "id": "preprint-20-tpu-conv-precision",
+    "title": "Preprint 20 — Silent loss of precision in transposed convolutions on a tensor processing unit during papyrus surface segmentation",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/20-tpu-transposed-convolution-precision-loss.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Documents torch_xla dropping mat_mul_precision() on transposed and backward convolutions and validates the fix."
+  },
+  {
+    "id": "preprint-21-scan-registration",
+    "title": "Preprint 21 — Local sub-voxel surface transfer and downstream contrast evaluation across reconstructed Herculaneum micro-CT volumes",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/21-local-sheet-registration-across-rebuilt-ct-scans.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "1,047 matched sites across 18 paired vctomo-pag1000 scrolls achieving 0.192 vox pooled LOO p90 registration error."
+  },
+  {
+    "id": "preprint-22-formal-equivalence",
+    "title": "Preprint 22 — Machine-checked formal equivalence and bit-exact algorithmic acceleration in virtual unrolling pipelines",
+    "category": "papers-preprints-reports",
+    "kind": "paper",
+    "url": "https://github.com/mh0pe/vesuvius-worklog/blob/main/papers/22-formal-equivalence-and-exact-acceleration-in-virtual-unrolling.md",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Summarizes 379 Lean 4.37.1 theorems, 7/7 equivalence suites, and verified upstream kernel speedups."
+  },
+  {
+    "id": "kaggle-ink-detection",
+    "title": "Kaggle: Vesuvius Challenge — Ink Detection",
+    "category": "competitions-milestones-community",
+    "kind": "competition",
+    "url": "https://www.kaggle.com/competitions/vesuvius-challenge-ink-detection/overview",
+    "author": "Vesuvius Challenge / Kaggle",
+    "license": "Competition Rules",
+    "summary": "2023 fragment-based ink detection machine learning competition that launched community ink modeling."
+  },
+  {
+    "id": "kaggle-ink-1st",
+    "title": "Kaggle Ink Detection — 1st Place Solution",
+    "category": "competitions-milestones-community",
+    "kind": "competition",
+    "url": "https://www.kaggle.com/competitions/vesuvius-challenge-ink-detection/discussion/417496",
+    "author": "Ryan Chesler",
+    "license": "Public write-up",
+    "summary": "First-place winning write-up from the 2023 Kaggle fragment ink detection competition."
+  },
+  {
+    "id": "kaggle-ink-2nd",
+    "title": "Kaggle Ink Detection — 2nd Place Solution",
+    "category": "competitions-milestones-community",
+    "kind": "competition",
+    "url": "https://www.kaggle.com/competitions/vesuvius-challenge-ink-detection/discussion/417255",
+    "author": "RTX2309",
+    "license": "Public write-up",
+    "summary": "Second-place write-up from the 2023 Kaggle fragment ink detection competition."
+  },
+  {
+    "id": "kaggle-ink-3rd",
+    "title": "Kaggle Ink Detection — 3rd Place Solution",
+    "category": "competitions-milestones-community",
+    "kind": "competition",
+    "url": "https://www.kaggle.com/competitions/vesuvius-challenge-ink-detection/discussion/417536",
+    "author": "wuyu",
+    "license": "Public write-up",
+    "summary": "Third-place write-up from the 2023 Kaggle fragment ink detection competition."
+  },
+  {
+    "id": "kaggle-ink-4th",
+    "title": "Kaggle Ink Detection — 4th Place Solution",
+    "category": "competitions-milestones-community",
+    "kind": "competition",
+    "url": "https://www.kaggle.com/competitions/vesuvius-challenge-ink-detection/discussion/417779",
+    "author": "POSCO DX (Heeyoung Ahn)",
+    "license": "Public write-up",
+    "summary": "Fourth-place write-up from the 2023 Kaggle fragment ink detection competition."
+  },
+  {
+    "id": "kaggle-ink-5th",
+    "title": "Kaggle Ink Detection — 5th Place Solution",
+    "category": "competitions-milestones-community",
+    "kind": "competition",
+    "url": "https://www.kaggle.com/competitions/vesuvius-challenge-ink-detection/discussion/417642",
+    "author": "Aksell",
+    "license": "Public write-up",
+    "summary": "Fifth-place write-up from the 2023 Kaggle fragment ink detection competition."
+  },
+  {
+    "id": "kaggle-ink-6th",
+    "title": "Kaggle Ink Detection — 6th Place Solution",
+    "category": "competitions-milestones-community",
+    "kind": "competition",
+    "url": "https://www.kaggle.com/competitions/vesuvius-challenge-ink-detection/discussion/417274",
+    "author": "chumajin",
+    "license": "Public write-up",
+    "summary": "Sixth-place write-up from the 2023 Kaggle fragment ink detection competition."
+  },
+  {
+    "id": "kaggle-ink-7th",
+    "title": "Kaggle Ink Detection — 7th Place Solution",
+    "category": "competitions-milestones-community",
+    "kind": "competition",
+    "url": "https://www.kaggle.com/competitions/vesuvius-challenge-ink-detection/discussion/417430",
+    "author": "OverthINKingSegmenter",
+    "license": "Public write-up",
+    "summary": "Seventh-place write-up from the 2023 Kaggle fragment ink detection competition."
+  },
+  {
+    "id": "kaggle-ink-8th",
+    "title": "Kaggle Ink Detection — 8th Place Solution",
+    "category": "competitions-milestones-community",
+    "kind": "competition",
+    "url": "https://www.kaggle.com/competitions/vesuvius-challenge-ink-detection/discussion/417383",
+    "author": "Luck is all you need",
+    "license": "Public write-up",
+    "summary": "Eighth-place write-up from the 2023 Kaggle fragment ink detection competition."
+  },
+  {
+    "id": "kaggle-ink-9th",
+    "title": "Kaggle Ink Detection — 9th Place Solution",
+    "category": "competitions-milestones-community",
+    "kind": "competition",
+    "url": "https://www.kaggle.com/competitions/vesuvius-challenge-ink-detection/discussion/417361",
+    "author": "still 1 fold, 2 net",
+    "license": "Public write-up",
+    "summary": "Ninth-place write-up from the 2023 Kaggle fragment ink detection competition."
+  },
+  {
+    "id": "kaggle-ink-10th",
+    "title": "Kaggle Ink Detection — 10th Place Solution",
+    "category": "competitions-milestones-community",
+    "kind": "competition",
+    "url": "https://www.kaggle.com/competitions/vesuvius-challenge-ink-detection/discussion/417363",
+    "author": "Feng Qilong",
+    "license": "Public write-up",
+    "summary": "Tenth-place write-up from the 2023 Kaggle fragment ink detection competition."
+  },
+  {
+    "id": "kaggle-surface-detection",
+    "title": "Kaggle: Vesuvius Challenge — Surface Detection",
+    "category": "competitions-milestones-community",
+    "kind": "competition",
+    "url": "https://www.kaggle.com/competitions/vesuvius-challenge-surface-detection",
+    "author": "Vesuvius Challenge / Kaggle",
+    "license": "Competition Rules",
+    "summary": "Kaggle competition targeting 3D papyrus sheet surface detection inside rolled Herculaneum CT volumes."
+  },
+  {
+    "id": "scrollprize-discord",
+    "title": "Vesuvius Challenge Discord Community",
+    "category": "competitions-milestones-community",
+    "kind": "community",
+    "url": "https://discord.com/invite/uTfNwwecCQ",
+    "author": "Vesuvius Challenge",
+    "license": "Community",
+    "summary": "Primary real-time community hub for segmentation, ink detection, data access, and prize updates."
+  },
+  {
+    "id": "grand-prize-presentation",
+    "title": "2023 Grand Prize Technical Presentation (YouTube)",
+    "category": "competitions-milestones-community",
+    "kind": "community",
+    "url": "https://www.youtube.com/watch?v=F5ak1pRaqVo&ab_channel=VesuviusChallenge",
+    "author": "Youssef Nader & Julian Schilliger",
+    "license": "YouTube",
+    "summary": "Official presentation walking through the 2023 Grand Prize segmentation and ink-detection pipeline."
+  },
+  {
+    "id": "scrollprize-2026-open-problems",
+    "title": "Vesuvius Challenge — 2026 Open Problems",
+    "category": "competitions-milestones-community",
+    "kind": "portal",
+    "url": "https://scrollprize.org/2026_open_problems",
+    "author": "Vesuvius Challenge",
+    "license": "Public",
+    "summary": "Official overview of open technical problems across virtual unrolling, turn assignment, and ink recovery."
+  },
+  {
+    "id": "scrollprize-2027-first-letters",
+    "title": "Vesuvius Challenge — 2027 First Letters Prize",
+    "category": "competitions-milestones-community",
+    "kind": "competition",
+    "url": "https://scrollprize.org/2027_first_letters",
+    "author": "Vesuvius Challenge",
+    "license": "Competition Rules",
+    "summary": "Official prize track targeting verifiable first-letter recovery in newly scanned scrolls."
+  },
+  {
+    "id": "scrollprize-master-plan",
+    "title": "Vesuvius Challenge — Master Plan",
+    "category": "competitions-milestones-community",
+    "kind": "portal",
+    "url": "https://scrollprize.org/master_plan",
+    "author": "Vesuvius Challenge",
+    "license": "Public",
+    "summary": "Official strategic roadmap for scaling virtual unwrapping and reading the Herculaneum library."
+  }
+]

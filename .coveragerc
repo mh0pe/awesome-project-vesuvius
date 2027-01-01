@@ -1,0 +1,13 @@
+[run]
+source = scripts,tools
+branch = false
+omit =
+    */__init__.py
+    */__pycache__/*
+
+[report]
+show_missing = true
+precision = 2
+exclude_lines =
+    pragma: no cover
+    if __name__ == .__main__.:

@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "awesome-project-vesuvius"
+version = "2027.1.a"
+description = "Curated, machine-validated catalog of open-source Vesuvius Challenge tools, models, datasets, proofs, and research."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.12"
+authors = [
+  {name = "Madison Hope Steiner (mh0pe)"},
+]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+]
+
+[project.urls]
+Homepage = "https://github.com/mh0pe/awesome-project-vesuvius"
+Repository = "https://github.com/mh0pe/awesome-project-vesuvius"
+Issues = "https://github.com/mh0pe/awesome-project-vesuvius/issues"
+
+[project.entry-points."commitizen.scheme"]
+year_month_letter_awesome = "tools.cz_year_month_letter:YearMonthLetterScheme"
+
+[tool.setuptools.packages.find]
+include = ["tools*", "scripts*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.commitizen]
+name = "cz_conventional_commits"
+version = "2027.1.a"
+version_provider = "pep621"
+version_scheme = "year_month_letter_awesome"
+tag_format = "v$version"
+ignored_tag_formats = ["december-2026-prize", "v0.*"]
+update_changelog_on_bump = true
+annotated_tag = true

@@ -11,12 +11,12 @@
     "official": true,
     "last_release_date": "2026-12-29",
     "last_merge_date": "2026-12-31",
-    "pr_stale_days_7d": 4.4,
-    "pr_stale_days_30d": 11.6,
+    "pr_stale_days_7d": 4.1,
+    "pr_stale_days_30d": 11.4,
     "pr_stale_days_90d": 11.7,
     "pr_stale_days_365d": 9.8,
     "stars": 408,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollprize-open-data-repo",
@@ -31,11 +31,11 @@
     "last_release_date": null,
     "last_merge_date": "2026-03-04",
     "pr_stale_days_7d": 7.0,
-    "pr_stale_days_30d": 17.1,
-    "pr_stale_days_90d": 17.1,
-    "pr_stale_days_365d": 6.8,
+    "pr_stale_days_30d": 17.9,
+    "pr_stale_days_90d": 17.9,
+    "pr_stale_days_365d": 7.0,
     "stars": 6,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "educelab-scrolls",
@@ -54,7 +54,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 9,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollprize-open-data-registry",
@@ -73,7 +73,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 2,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollprize-community-projects",
@@ -92,7 +92,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scroll1-denoised-ce-volumes",
@@ -111,7 +111,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scroll1-finished-cubes",
@@ -130,7 +130,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scroll1-open-cubes",
@@ -149,7 +149,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollprize-data-browser-pherc0139",
@@ -168,7 +168,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollprize-home",
@@ -187,7 +187,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollprize-open-data",
@@ -206,7 +206,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-accelerators",
@@ -225,7 +225,7 @@
     "pr_stale_days_90d": 0.0,
     "pr_stale_days_365d": 0.0,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-c",
@@ -239,12 +239,12 @@
     "official": true,
     "last_release_date": "2026-12-29",
     "last_merge_date": "2026-12-31",
-    "pr_stale_days_7d": 4.4,
-    "pr_stale_days_30d": 11.6,
+    "pr_stale_days_7d": 4.1,
+    "pr_stale_days_30d": 11.4,
     "pr_stale_days_90d": 11.7,
     "pr_stale_days_365d": 9.8,
     "stars": 408,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollprize-vc-delta3d",
@@ -258,12 +258,12 @@
     "official": true,
     "last_release_date": "2026-11-12",
     "last_merge_date": "2026-11-13",
-    "pr_stale_days_7d": 6.7,
-    "pr_stale_days_30d": 16.4,
-    "pr_stale_days_90d": 6.2,
-    "pr_stale_days_365d": 6.2,
+    "pr_stale_days_7d": 6.3,
+    "pr_stale_days_30d": 15.5,
+    "pr_stale_days_90d": 6.3,
+    "pr_stale_days_365d": 6.3,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "darthceltic-argus",
@@ -282,7 +282,7 @@
     "pr_stale_days_90d": 0.0,
     "pr_stale_days_365d": 0.0,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-python",
@@ -301,7 +301,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 18,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-data-download",
@@ -320,7 +320,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 8,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-image",
@@ -339,7 +339,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollprize-scroll2zarr",
@@ -354,11 +354,11 @@
     "last_release_date": null,
     "last_merge_date": null,
     "pr_stale_days_7d": 7.0,
-    "pr_stale_days_30d": 27.2,
-    "pr_stale_days_90d": 40.6,
-    "pr_stale_days_365d": 40.6,
+    "pr_stale_days_30d": 27.3,
+    "pr_stale_days_90d": 41.4,
+    "pr_stale_days_365d": 41.4,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-build",
@@ -377,7 +377,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 2,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-phalanx",
@@ -396,7 +396,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 2,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "llfio-chunkloader",
@@ -415,7 +415,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 1,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-catalog",
@@ -434,7 +434,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 1,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scroll-data-audit",
@@ -453,7 +453,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scroll-data-preprocessing",
@@ -472,7 +472,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-basic-compression",
@@ -491,7 +491,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "villa-pr-3246",
@@ -510,7 +510,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "villa-pr-3249",
@@ -529,7 +529,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vc3d",
@@ -543,12 +543,12 @@
     "official": true,
     "last_release_date": "2026-12-29",
     "last_merge_date": "2026-12-31",
-    "pr_stale_days_7d": 4.4,
-    "pr_stale_days_30d": 11.6,
+    "pr_stale_days_7d": 4.1,
+    "pr_stale_days_30d": 11.4,
     "pr_stale_days_90d": 11.7,
     "pr_stale_days_365d": 9.8,
     "stars": 408,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-gui",
@@ -567,7 +567,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 9,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-render",
@@ -586,7 +586,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 9,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-browser",
@@ -605,7 +605,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 5,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "crackle-viewer",
@@ -624,7 +624,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 11,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vc-whiteboard-dev",
@@ -643,7 +643,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 14,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vc-whiteboard-viewer",
@@ -662,7 +662,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 14,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "khartes",
@@ -681,7 +681,7 @@
     "pr_stale_days_90d": 90.0,
     "pr_stale_days_365d": 365.0,
     "stars": 20,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "wj-wt-ftt",
@@ -700,7 +700,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 1,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollprize-vesuvius-gui",
@@ -716,10 +716,10 @@
     "last_merge_date": null,
     "pr_stale_days_7d": 7.0,
     "pr_stale_days_30d": 27.5,
-    "pr_stale_days_90d": 41.6,
-    "pr_stale_days_365d": 41.6,
+    "pr_stale_days_90d": 42.4,
+    "pr_stale_days_365d": 42.4,
     "stars": 1,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scroll-slab-viewer",
@@ -738,7 +738,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 11,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-blender",
@@ -757,7 +757,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 6,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "segment-viewer",
@@ -776,7 +776,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 5,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scroll-sleuth",
@@ -795,7 +795,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 1,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollprize-neuroglancer",
@@ -814,7 +814,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollprize-vc3d-deps",
@@ -833,7 +833,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "neuroglancer-mini",
@@ -852,7 +852,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "pipeline-visualize",
@@ -871,7 +871,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-compare",
@@ -890,7 +890,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scroll-viewer",
@@ -909,7 +909,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "winding-sync",
@@ -926,9 +926,9 @@
     "pr_stale_days_7d": 7.0,
     "pr_stale_days_30d": 30.0,
     "pr_stale_days_90d": 90.0,
-    "pr_stale_days_365d": 156.8,
+    "pr_stale_days_365d": 157.6,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "volume-cartographer-educelab",
@@ -947,7 +947,7 @@
     "pr_stale_days_90d": 4.3,
     "pr_stale_days_365d": 13.1,
     "stars": 74,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollreading",
@@ -963,10 +963,10 @@
     "last_merge_date": null,
     "pr_stale_days_7d": 7.0,
     "pr_stale_days_30d": 30.0,
-    "pr_stale_days_90d": 89.7,
-    "pr_stale_days_365d": 149.6,
+    "pr_stale_days_90d": 89.9,
+    "pr_stale_days_365d": 150.3,
     "stars": 3,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "volume-cartographer-hendrikschilling",
@@ -985,7 +985,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 1,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "march-2024-progress-submission",
@@ -1004,7 +1004,7 @@
     "pr_stale_days_90d": 90.0,
     "pr_stale_days_365d": 365.0,
     "stars": 2,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "volume-cartographer-spacegaier",
@@ -1023,7 +1023,7 @@
     "pr_stale_days_90d": 90.0,
     "pr_stale_days_365d": 365.0,
     "stars": 9,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollfiesta-public",
@@ -1037,12 +1037,12 @@
     "official": false,
     "last_release_date": null,
     "last_merge_date": "2027-01-01",
-    "pr_stale_days_7d": 6.9,
+    "pr_stale_days_7d": 6.7,
     "pr_stale_days_30d": 28.9,
-    "pr_stale_days_90d": 25.4,
-    "pr_stale_days_365d": 32.1,
+    "pr_stale_days_90d": 25.2,
+    "pr_stale_days_365d": 32.2,
     "stars": 7,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "herculex",
@@ -1056,12 +1056,12 @@
     "official": false,
     "last_release_date": null,
     "last_merge_date": "2026-12-12",
-    "pr_stale_days_7d": 5.0,
-    "pr_stale_days_30d": 4.3,
-    "pr_stale_days_90d": 3.3,
-    "pr_stale_days_365d": 3.3,
+    "pr_stale_days_7d": 3.6,
+    "pr_stale_days_30d": 3.7,
+    "pr_stale_days_90d": 3.1,
+    "pr_stale_days_365d": 3.1,
     "stars": 1,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "villa-pr-997-augmentations",
@@ -1080,7 +1080,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "lcparker-synthetic-pages",
@@ -1099,7 +1099,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 1,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vc-surface-models",
@@ -1118,7 +1118,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 2,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "cpu-segment-rendering",
@@ -1137,7 +1137,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 86,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "fast-segment-rendering",
@@ -1156,7 +1156,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 86,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "thaumato-anakalyptor",
@@ -1175,7 +1175,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 86,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "quick-segment",
@@ -1194,7 +1194,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 14,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "volumetric-instance-to-mesh",
@@ -1213,7 +1213,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 3,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "volumetric-vesuvius-labelling",
@@ -1232,7 +1232,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 6,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "va-sheet-tracer",
@@ -1251,7 +1251,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "volume-annotate",
@@ -1270,7 +1270,7 @@
     "pr_stale_days_90d": 90.0,
     "pr_stale_days_365d": 365.0,
     "stars": 18,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "fasp-patch-consensus",
@@ -1289,7 +1289,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 7,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-segment2voxel",
@@ -1308,7 +1308,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 2,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-3d-datasets",
@@ -1327,7 +1327,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 2,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-autoseg-preprocess",
@@ -1346,7 +1346,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 1,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "eligible-spiral-dataset",
@@ -1365,7 +1365,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "faster-herculex",
@@ -1384,7 +1384,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hraun",
@@ -1403,7 +1403,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "lcparker-mask3d",
@@ -1422,7 +1422,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollfiesta-cuda-mls",
@@ -1441,7 +1441,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollfiesta-mls-cubecl",
@@ -1460,7 +1460,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollfiesta-mls-hip",
@@ -1479,7 +1479,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "segmata",
@@ -1498,7 +1498,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "spiral-fit-consumer-gpu",
@@ -1517,7 +1517,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "spiral-winding-audit",
@@ -1536,7 +1536,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-automesh",
@@ -1555,7 +1555,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "winding-ruler",
@@ -1574,7 +1574,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "herculex-pr-21",
@@ -1593,7 +1593,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "bruniss-large-segments",
@@ -1612,7 +1612,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scroll4-gabor-filters",
@@ -1631,7 +1631,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "s5-initial-trace",
@@ -1650,7 +1650,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "lcparker-pretraining-advantage",
@@ -1669,7 +1669,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "rescaled-fragments-791um",
@@ -1688,7 +1688,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "bruniss-p2-surface-predictions",
@@ -1707,7 +1707,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "bruniss-s4-surface-predictions",
@@ -1726,7 +1726,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "cut-and-rejoin",
@@ -1745,7 +1745,7 @@
     "pr_stale_days_90d": 0.0,
     "pr_stale_days_365d": 0.0,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "onesheet",
@@ -1764,7 +1764,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "sheetvote",
@@ -1783,7 +1783,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "windcheck",
@@ -1802,7 +1802,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "tifxyz-repair",
@@ -1818,10 +1818,10 @@
     "last_merge_date": null,
     "pr_stale_days_7d": 7.0,
     "pr_stale_days_30d": 30.0,
-    "pr_stale_days_90d": 36.7,
-    "pr_stale_days_365d": 36.7,
+    "pr_stale_days_90d": 37.6,
+    "pr_stale_days_365d": 37.6,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "tifxyz-doctor",
@@ -1835,12 +1835,12 @@
     "official": false,
     "last_release_date": "2026-07-29",
     "last_merge_date": "2026-07-29",
-    "pr_stale_days_7d": 7.0,
-    "pr_stale_days_30d": 30.0,
-    "pr_stale_days_90d": 90.0,
-    "pr_stale_days_365d": 99.9,
+    "pr_stale_days_7d": 4.8,
+    "pr_stale_days_30d": 20.1,
+    "pr_stale_days_90d": 60.1,
+    "pr_stale_days_365d": 75.4,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "educelab-openabf",
@@ -1859,7 +1859,7 @@
     "pr_stale_days_90d": 30.3,
     "pr_stale_days_365d": 5.1,
     "stars": 63,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "fiberjoin",
@@ -1878,7 +1878,7 @@
     "pr_stale_days_90d": 0.0,
     "pr_stale_days_365d": 0.0,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "mesh-merger",
@@ -1897,7 +1897,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 86,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "slim-uv",
@@ -1916,7 +1916,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 86,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "slim-flatboi",
@@ -1935,7 +1935,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 3,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "layerslip",
@@ -1954,7 +1954,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-unmerge",
@@ -1973,7 +1973,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "mesh-merging-prototype",
@@ -1992,7 +1992,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "villa-pr-3250",
@@ -2011,7 +2011,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "marks-between-scans",
@@ -2024,13 +2024,13 @@
     "summary": "Local sub-voxel registration transferring traced tifxyz sheets to rebuilt vctomo-pag1000 scans (0.19 vox pooled p90 across 1,047 sites).",
     "official": false,
     "last_release_date": "2027-01-01",
-    "last_merge_date": "2026-12-31",
+    "last_merge_date": "2027-01-01",
     "pr_stale_days_7d": 0.0,
     "pr_stale_days_30d": 0.0,
     "pr_stale_days_90d": 0.0,
     "pr_stale_days_365d": 0.0,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "villa-volume-registration",
@@ -2044,12 +2044,12 @@
     "official": true,
     "last_release_date": "2026-12-29",
     "last_merge_date": "2026-12-31",
-    "pr_stale_days_7d": 4.4,
-    "pr_stale_days_30d": 11.6,
+    "pr_stale_days_7d": 4.1,
+    "pr_stale_days_30d": 11.4,
     "pr_stale_days_90d": 11.7,
     "pr_stale_days_365d": 9.8,
     "stars": 408,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "harmos-vctomo-align",
@@ -2062,13 +2062,13 @@
     "summary": "Parametric whole-volume registration transferring surfaces, labels, and points to rebuilt scans of 19 scrolls with helical view-phase models.",
     "official": false,
     "last_release_date": "2026-12-25",
-    "last_merge_date": null,
-    "pr_stale_days_7d": null,
-    "pr_stale_days_30d": null,
-    "pr_stale_days_90d": null,
-    "pr_stale_days_365d": null,
+    "last_merge_date": "2027-01-01",
+    "pr_stale_days_7d": 0.2,
+    "pr_stale_days_30d": 0.2,
+    "pr_stale_days_90d": 0.2,
+    "pr_stale_days_365d": 0.2,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "educelab-herc-pipeline",
@@ -2083,11 +2083,11 @@
     "last_release_date": "2026-12-17",
     "last_merge_date": null,
     "pr_stale_days_7d": 7.0,
-    "pr_stale_days_30d": 10.3,
-    "pr_stale_days_90d": 10.3,
-    "pr_stale_days_365d": 10.3,
+    "pr_stale_days_30d": 11.1,
+    "pr_stale_days_90d": 11.1,
+    "pr_stale_days_365d": 11.1,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "educelab-registration-toolkit",
@@ -2106,7 +2106,7 @@
     "pr_stale_days_90d": 0.0,
     "pr_stale_days_365d": 2.9,
     "stars": 2,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-scroll-alignment",
@@ -2125,7 +2125,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 2,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "s2slabmap",
@@ -2144,7 +2144,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "fast-ink-maps",
@@ -2163,7 +2163,7 @@
     "pr_stale_days_90d": 0.0,
     "pr_stale_days_365d": 0.0,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "inkrs",
@@ -2178,11 +2178,11 @@
     "last_release_date": "2026-11-25",
     "last_merge_date": "2026-11-25",
     "pr_stale_days_7d": 7.0,
-    "pr_stale_days_30d": 8.3,
-    "pr_stale_days_90d": 0.7,
-    "pr_stale_days_365d": 0.7,
+    "pr_stale_days_30d": 9.1,
+    "pr_stale_days_90d": 0.8,
+    "pr_stale_days_365d": 0.8,
     "stars": 1,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "ink-id",
@@ -2201,7 +2201,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 66,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-autoresearch",
@@ -2220,7 +2220,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": 0.0,
     "stars": 8,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollmae",
@@ -2239,7 +2239,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 1,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "dino-ink-detection",
@@ -2258,7 +2258,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 2,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-grandprize-winner",
@@ -2277,7 +2277,7 @@
     "pr_stale_days_90d": 90.0,
     "pr_stale_days_365d": 365.0,
     "stars": 629,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-gp-plus",
@@ -2296,7 +2296,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 2,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-kintsugi",
@@ -2315,7 +2315,7 @@
     "pr_stale_days_90d": 90.0,
     "pr_stale_days_365d": 365.0,
     "stars": 4,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-first-letters",
@@ -2334,7 +2334,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 138,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "reader-v5",
@@ -2348,12 +2348,12 @@
     "official": false,
     "last_release_date": null,
     "last_merge_date": null,
-    "pr_stale_days_7d": 3.9,
-    "pr_stale_days_30d": 4.4,
-    "pr_stale_days_90d": 4.4,
-    "pr_stale_days_365d": 4.4,
+    "pr_stale_days_7d": 2.3,
+    "pr_stale_days_30d": 2.6,
+    "pr_stale_days_90d": 2.6,
+    "pr_stale_days_365d": 2.6,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "gp-runner-up-schlessinger",
@@ -2370,9 +2370,9 @@
     "pr_stale_days_7d": 7.0,
     "pr_stale_days_30d": 30.0,
     "pr_stale_days_90d": 90.0,
-    "pr_stale_days_365d": 277.6,
+    "pr_stale_days_365d": 277.9,
     "stars": 16,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "inkalyzer",
@@ -2391,7 +2391,7 @@
     "pr_stale_days_90d": 90.0,
     "pr_stale_days_365d": 365.0,
     "stars": 3,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "gp-runner-up-erdpx",
@@ -2410,7 +2410,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 35,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "gp-runner-up-sqmah",
@@ -2429,7 +2429,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 21,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-pretraining",
@@ -2448,7 +2448,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 14,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "3d-ink-detection",
@@ -2467,7 +2467,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 8,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "herculaneum-scroll-labels",
@@ -2486,7 +2486,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 6,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-ink-generator",
@@ -2505,7 +2505,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 4,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "dinov2-vesuvius",
@@ -2524,7 +2524,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "first-letters-survey",
@@ -2543,7 +2543,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "ink-seer",
@@ -2562,7 +2562,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "lsm-large-scroll-model",
@@ -2581,7 +2581,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "reader-v5-fast",
@@ -2600,7 +2600,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scroll-fourth-second",
@@ -2619,7 +2619,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "sheetstream",
@@ -2638,7 +2638,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "kaggle-25d-baseline",
@@ -2657,7 +2657,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "ryan-3d-ink-predictions",
@@ -2676,7 +2676,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "bruniss-crackle-labels",
@@ -2695,7 +2695,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "reader-v5-pr-4",
@@ -2714,7 +2714,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "youssef-scroll4-predictions",
@@ -2733,7 +2733,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scroll-first-letters",
@@ -2752,7 +2752,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "uv-predictions-visualizer",
@@ -2771,7 +2771,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "bruniss-3d-ink",
@@ -2790,7 +2790,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-mh0pe-b2-reader",
@@ -2809,7 +2809,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-mh0pe-b2-finetuned",
@@ -2828,7 +2828,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-mh0pe-b2-paired",
@@ -2847,7 +2847,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-winding-surface-v4",
@@ -2866,7 +2866,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-dreamskid-herculabels",
@@ -2885,7 +2885,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-mh0pe-atlas-30k-crosswalk",
@@ -2904,7 +2904,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-mh0pe-megasheet-geometry",
@@ -2923,7 +2923,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-fiber-winding-distance-classifier",
@@ -2942,7 +2942,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-fold-probe",
@@ -2961,7 +2961,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-lasagna-fiber",
@@ -2980,7 +2980,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-rds777-reader-v5-layer-order",
@@ -2999,7 +2999,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-rossaat-traced-sheets",
@@ -3018,7 +3018,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-qualzz20-atlas-30k",
@@ -3037,7 +3037,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-winding-surface-v3",
@@ -3056,7 +3056,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-broekzak-herculex-sheets",
@@ -3075,7 +3075,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-qualzz20-atlas-15k",
@@ -3094,7 +3094,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-stos",
@@ -3113,7 +3113,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-ruiconte-argus-v3",
@@ -3132,7 +3132,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-dinovol-eval-surfaces",
@@ -3151,7 +3151,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-ink-paris4-3d-4.8um",
@@ -3170,7 +3170,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-fiber-tracer-large",
@@ -3189,7 +3189,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-sheet-tracer-7pt",
@@ -3208,7 +3208,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-domenicor046-reader-v2-labels",
@@ -3227,7 +3227,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-hecate",
@@ -3246,7 +3246,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-profilometer",
@@ -3265,7 +3265,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-ink-9um",
@@ -3284,7 +3284,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-winding-model-9um",
@@ -3303,7 +3303,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-ink-3d-dino-guided",
@@ -3322,7 +3322,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-lasagna",
@@ -3341,7 +3341,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-ink-coverage-32um",
@@ -3360,7 +3360,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-ink-canonical-2um",
@@ -3379,7 +3379,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-surface-m7-nnunet",
@@ -3398,7 +3398,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-pherc1667-iter5",
@@ -3417,7 +3417,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-dinovol-v2-ps8-paris4",
@@ -3436,7 +3436,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-ink-detection-pipeline",
@@ -3455,7 +3455,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-resnet50-3um",
@@ -3474,7 +3474,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-resnet50-7.9um",
@@ -3493,7 +3493,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "hf-scrollprize-timesformer-gp-scroll1",
@@ -3512,7 +3512,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-hunt-skill",
@@ -3531,7 +3531,7 @@
     "pr_stale_days_90d": 0.0,
     "pr_stale_days_365d": 0.0,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-sheet-tools",
@@ -3550,7 +3550,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": 0.5,
     "stars": 2,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "khj1222-validation-harness",
@@ -3569,7 +3569,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 1,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "pherc1218-topological-repair",
@@ -3588,7 +3588,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "equivalence-proofs-summary",
@@ -3601,13 +3601,13 @@
     "summary": "Machine-readable proof summary covering TurboLean, PastaLean, ClangIR, and zword formal equivalence suites.",
     "official": false,
     "last_release_date": "2027-01-01",
-    "last_merge_date": "2027-01-01",
+    "last_merge_date": "2027-01-02",
     "pr_stale_days_7d": 0.0,
     "pr_stale_days_30d": 0.0,
     "pr_stale_days_90d": 0.0,
     "pr_stale_days_365d": 0.0,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-worklog",
@@ -3620,13 +3620,13 @@
     "summary": "Rolling 3-month public changelog, owned asset catalog, 18 research preprints, formal proof receipts, and benchmark CSVs.",
     "official": false,
     "last_release_date": "2027-01-01",
-    "last_merge_date": "2027-01-01",
+    "last_merge_date": "2027-01-02",
     "pr_stale_days_7d": 0.0,
     "pr_stale_days_30d": 0.0,
     "pr_stale_days_90d": 0.0,
     "pr_stale_days_365d": 0.0,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-repro",
@@ -3643,9 +3643,9 @@
     "pr_stale_days_7d": 7.0,
     "pr_stale_days_30d": 30.0,
     "pr_stale_days_90d": 90.0,
-    "pr_stale_days_365d": 142.8,
+    "pr_stale_days_365d": 143.7,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-surface-geometry-diagnostic",
@@ -3664,26 +3664,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": 1.3,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
-  },
-  {
-    "id": "awesome-project-vesuvius",
-    "title": "awesome-project-vesuvius",
-    "category": "formal-verification-reproducibility",
-    "kind": "portal",
-    "url": "https://github.com/mh0pe/awesome-project-vesuvius",
-    "author": "mh0pe",
-    "license": "MIT",
-    "summary": "Machine-validated JSON catalog and curated Awesome list covering the open-source Vesuvius Challenge ecosystem.",
-    "official": false,
-    "last_release_date": null,
-    "last_merge_date": null,
-    "pr_stale_days_7d": null,
-    "pr_stale_days_30d": null,
-    "pr_stale_days_90d": null,
-    "pr_stale_days_365d": null,
-    "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "spiralcheck",
@@ -3697,12 +3678,31 @@
     "official": false,
     "last_release_date": null,
     "last_merge_date": null,
-    "pr_stale_days_7d": null,
-    "pr_stale_days_30d": null,
-    "pr_stale_days_90d": null,
-    "pr_stale_days_365d": null,
+    "pr_stale_days_7d": 0.3,
+    "pr_stale_days_30d": 0.3,
+    "pr_stale_days_90d": 0.3,
+    "pr_stale_days_365d": 0.3,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
+  },
+  {
+    "id": "awesome-project-vesuvius",
+    "title": "awesome-project-vesuvius",
+    "category": "formal-verification-reproducibility",
+    "kind": "portal",
+    "url": "https://github.com/mh0pe/awesome-project-vesuvius",
+    "author": "mh0pe",
+    "license": "MIT",
+    "summary": "Machine-validated JSON catalog and curated Awesome list covering the open-source Vesuvius Challenge ecosystem.",
+    "official": false,
+    "last_release_date": null,
+    "last_merge_date": null,
+    "pr_stale_days_7d": 0.7,
+    "pr_stale_days_30d": 0.7,
+    "pr_stale_days_90d": 0.7,
+    "pr_stale_days_365d": 0.7,
+    "stars": 0,
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "vesuvius-phantom-audit",
@@ -3721,7 +3721,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": 0,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "herculaneum-scroll-tools",
@@ -3740,7 +3740,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "pytorch-xla-pr-9779",
@@ -3759,7 +3759,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "arxiv-educelab-scrolls",
@@ -3778,7 +3778,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "report-fiber-segments-gist",
@@ -3797,7 +3797,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "material-campfire-scrolls",
@@ -3816,7 +3816,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "report-first-ink-scroll1",
@@ -3835,7 +3835,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "dissertation-hard-hearted-scrolls",
@@ -3854,7 +3854,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "report-overthinking-resolution",
@@ -3873,7 +3873,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "report-intro-ink-detection",
@@ -3892,7 +3892,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "report-kaggle-top-model-analysis",
@@ -3911,7 +3911,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "report-scroll-equalizer",
@@ -3930,7 +3930,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-00-set-aside",
@@ -3949,7 +3949,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-01-cut-and-rejoin",
@@ -3968,7 +3968,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-02-negative-controls",
@@ -3987,7 +3987,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-04-stroke-transfer",
@@ -4006,7 +4006,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-05-correlated-turns",
@@ -4025,7 +4025,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-06-written-face",
@@ -4044,7 +4044,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-07-executable-protocols",
@@ -4063,7 +4063,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-08-retrace-repeatability",
@@ -4082,7 +4082,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-09-mirror-asymmetry",
@@ -4101,7 +4101,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-11-ink-vs-fibre",
@@ -4120,7 +4120,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-13-numerical-repro",
@@ -4139,7 +4139,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-14-turn-ties",
@@ -4158,7 +4158,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-16-blinded-vlm",
@@ -4177,7 +4177,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-18-surface-score",
@@ -4196,7 +4196,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-19-surface-area-census",
@@ -4215,7 +4215,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-20-tpu-conv-precision",
@@ -4234,7 +4234,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-21-scan-registration",
@@ -4253,7 +4253,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "preprint-22-formal-equivalence",
@@ -4272,7 +4272,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "report-thaumato-anakalyptor",
@@ -4291,7 +4291,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "grand-prize-presentation",
@@ -4310,7 +4310,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "kaggle-ink-detection",
@@ -4329,7 +4329,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "kaggle-surface-detection",
@@ -4348,7 +4348,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollprize-discord",
@@ -4367,7 +4367,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollprize-2026-open-problems",
@@ -4386,7 +4386,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollprize-2027-first-letters",
@@ -4405,7 +4405,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "scrollprize-master-plan",
@@ -4424,7 +4424,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "kaggle-ink-10th",
@@ -4443,7 +4443,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "kaggle-ink-1st",
@@ -4462,7 +4462,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "kaggle-ink-2nd",
@@ -4481,7 +4481,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "kaggle-ink-3rd",
@@ -4500,7 +4500,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "kaggle-ink-4th",
@@ -4519,7 +4519,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "kaggle-ink-5th",
@@ -4538,7 +4538,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "kaggle-ink-6th",
@@ -4557,7 +4557,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "kaggle-ink-7th",
@@ -4576,7 +4576,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "kaggle-ink-8th",
@@ -4595,7 +4595,7 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   },
   {
     "id": "kaggle-ink-9th",
@@ -4614,6 +4614,6 @@
     "pr_stale_days_90d": null,
     "pr_stale_days_365d": null,
     "stars": null,
-    "metrics_updated_at": "2027-01-01"
+    "metrics_updated_at": "2027-01-02"
   }
 ]
